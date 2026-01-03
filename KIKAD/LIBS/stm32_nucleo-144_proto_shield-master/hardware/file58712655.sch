@@ -1,0 +1,760 @@
+EESchema Schematic File Version 2
+LIBS:power
+LIBS:device
+LIBS:transistors
+LIBS:conn
+LIBS:linear
+LIBS:regul
+LIBS:74xx
+LIBS:cmos4000
+LIBS:adc-dac
+LIBS:memory
+LIBS:xilinx
+LIBS:microcontrollers
+LIBS:dsp
+LIBS:microchip
+LIBS:analog_switches
+LIBS:motorola
+LIBS:texas
+LIBS:intel
+LIBS:audio
+LIBS:interface
+LIBS:digital-audio
+LIBS:philips
+LIBS:display
+LIBS:cypress
+LIBS:siliconi
+LIBS:opto
+LIBS:atmel
+LIBS:contrib
+LIBS:valves
+LIBS:stm32_nucleo-144_proto_shield-cache
+EELAYER 25 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 2 2
+Title "TUBO Interconnexion board"
+Date "6 Janvier 2017"
+Rev "1.0"
+Comp ""
+Comment1 "Auteur : GMSJ"
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+Text Label 10300 4650 2    60   ~ 0
+SS
+Text Label 10300 4550 2    60   ~ 0
+MOSI
+Text Label 10300 4450 2    60   ~ 0
+MISO
+Text Label 10300 4350 2    60   ~ 0
+SCK
+$Comp
+L GND #PWR?
+U 1 1 58716696
+P 10000 4900
+F 0 "#PWR?" H 10000 4900 30  0001 C CNN
+F 1 "GND" H 10000 4830 30  0001 C CNN
+F 2 "" H 10000 4900 60  0001 C CNN
+F 3 "" H 10000 4900 60  0001 C CNN
+	1    10000 4900
+	1    0    0    -1  
+$EndComp
+Text Label 10300 4150 2    60   ~ 0
+AREF
+Text Label 10300 4050 2    60   ~ 0
+AD4/SDA
+Text Label 10300 3950 2    60   ~ 0
+AD5/SCL
+$Comp
+L GND #PWR?
+U 1 1 58716697
+P 9400 4750
+F 0 "#PWR?" H 9400 4750 30  0001 C CNN
+F 1 "GND" H 9400 4680 30  0001 C CNN
+F 2 "" H 9400 4750 60  0001 C CNN
+F 3 "" H 9400 4750 60  0001 C CNN
+	1    9400 4750
+	1    0    0    -1  
+$EndComp
+$Comp
+L +5V #PWR?
+U 1 1 58716698
+P 9550 3950
+F 0 "#PWR?" H 9550 4040 20  0001 C CNN
+F 1 "+5V" H 9550 4040 30  0000 C CNN
+F 2 "" H 9550 3950 60  0001 C CNN
+F 3 "" H 9550 3950 60  0001 C CNN
+	1    9550 3950
+	1    0    0    -1  
+$EndComp
+$Comp
+L +3.3V #PWR?
+U 1 1 58716699
+P 9400 3950
+F 0 "#PWR?" H 9400 3910 30  0001 C CNN
+F 1 "+3.3V" H 9400 4060 30  0000 C CNN
+F 2 "" H 9400 3950 60  0001 C CNN
+F 3 "" H 9400 3950 60  0001 C CNN
+	1    9400 3950
+	1    0    0    -1  
+$EndComp
+Text Label 9050 4200 0    60   ~ 0
+RESET
+Text Label 9050 4700 0    60   ~ 0
+VIN
+Text Label 9050 4100 0    60   ~ 0
+IOREF
+Text Label 9050 5850 0    60   ~ 0
+AD5/SCL
+Text Label 9050 5750 0    60   ~ 0
+AD4/SDA
+Text Label 9050 5650 0    60   ~ 0
+AD3
+Text Label 9050 5550 0    60   ~ 0
+AD2
+Text Label 9050 5450 0    60   ~ 0
+AD1
+Text Label 9050 5350 0    60   ~ 0
+AD0
+Text Label 10300 4750 2    60   ~ 0
+IO9
+Text Label 10300 4850 2    60   ~ 0
+IO8
+Text Label 10300 5150 2    60   ~ 0
+IO7
+Text Label 10300 5250 2    60   ~ 0
+IO6
+Text Label 10300 5350 2    60   ~ 0
+IO5
+Text Label 10300 5450 2    60   ~ 0
+IO4
+Text Label 10300 5550 2    60   ~ 0
+IO3
+Text Label 10300 5650 2    60   ~ 0
+IO2
+Text Label 10300 5750 2    60   ~ 0
+IO1
+Text Label 10300 5850 2    60   ~ 0
+IO0
+NoConn ~ 8950 4000
+$Comp
+L PWR_FLAG #FLG?
+U 1 1 5871669A
+P 750 7400
+F 0 "#FLG?" H 750 7495 30  0001 C CNN
+F 1 "PWR_FLAG" H 750 7580 30  0000 C CNN
+F 2 "" H 750 7400 60  0001 C CNN
+F 3 "" H 750 7400 60  0001 C CNN
+	1    750  7400
+	-1   0    0    1   
+$EndComp
+$Comp
+L PWR_FLAG #FLG?
+U 1 1 5871669B
+P 1050 7400
+F 0 "#FLG?" H 1050 7495 30  0001 C CNN
+F 1 "PWR_FLAG" H 1050 7580 30  0000 C CNN
+F 2 "" H 1050 7400 60  0001 C CNN
+F 3 "" H 1050 7400 60  0001 C CNN
+	1    1050 7400
+	-1   0    0    1   
+$EndComp
+$Comp
+L PWR_FLAG #FLG?
+U 1 1 5871669C
+P 1350 7200
+F 0 "#FLG?" H 1350 7295 30  0001 C CNN
+F 1 "PWR_FLAG" H 1350 7380 30  0000 C CNN
+F 2 "" H 1350 7200 60  0001 C CNN
+F 3 "" H 1350 7200 60  0001 C CNN
+	1    1350 7200
+	1    0    0    -1  
+$EndComp
+$Comp
+L GND #PWR?
+U 1 1 5871669D
+P 1350 7500
+F 0 "#PWR?" H 1350 7500 30  0001 C CNN
+F 1 "GND" H 1350 7430 30  0001 C CNN
+F 2 "" H 1350 7500 60  0001 C CNN
+F 3 "" H 1350 7500 60  0001 C CNN
+	1    1350 7500
+	1    0    0    -1  
+$EndComp
+$Comp
+L +5V #PWR?
+U 1 1 5871669E
+P 1050 7200
+F 0 "#PWR?" H 1050 7290 20  0001 C CNN
+F 1 "+5V" H 1050 7290 30  0000 C CNN
+F 2 "" H 1050 7200 60  0001 C CNN
+F 3 "" H 1050 7200 60  0001 C CNN
+	1    1050 7200
+	1    0    0    -1  
+$EndComp
+$Comp
+L +3.3V #PWR?
+U 1 1 5871669F
+P 750 7200
+F 0 "#PWR?" H 750 7160 30  0001 C CNN
+F 1 "+3.3V" H 750 7310 30  0000 C CNN
+F 2 "" H 750 7200 60  0001 C CNN
+F 3 "" H 750 7200 60  0001 C CNN
+	1    750  7200
+	1    0    0    -1  
+$EndComp
+NoConn ~ 10400 4150
+NoConn ~ 10400 4350
+NoConn ~ 10400 4450
+NoConn ~ 10400 4550
+NoConn ~ 10400 4650
+NoConn ~ 10400 4750
+NoConn ~ 10400 4850
+NoConn ~ 8950 4100
+NoConn ~ 8950 4200
+NoConn ~ 8950 5450
+NoConn ~ 8950 5550
+NoConn ~ 8950 5650
+NoConn ~ 10400 5850
+NoConn ~ 10400 5750
+NoConn ~ 10400 5650
+NoConn ~ 10400 5550
+NoConn ~ 10400 5450
+NoConn ~ 10400 5350
+NoConn ~ 10400 5250
+Text Notes 8550 6400 0    60   ~ 0
+Enlevez les symboles de non connection \nsur les broches utilisées.
+Text Notes 8550 6150 0    60   ~ 0
+Utilisez la fonction "copier label" pour connecter \nune broche à votre schéma.
+NoConn ~ 8950 4700
+Text Notes 8600 3700 0    60   ~ 12
+Ne pas modifier la référence des connecteurs
+$Comp
+L CONN_01X08 P?
+U 1 1 587166A0
+P 8750 4350
+F 0 "P?" H 8750 3900 50  0000 C CNN
+F 1 "CONN_01X08" V 8850 4400 50  0000 C CNN
+F 2 "IUT-CONNECTIQUE:IUT-SIL-8" H 8750 4350 50  0001 C CNN
+F 3 "" H 8750 4350 50  0000 C CNN
+	1    8750 4350
+	-1   0    0    1   
+$EndComp
+$Comp
+L CONN_01X08 P?
+U 1 1 587166A1
+P 10600 5500
+F 0 "P?" H 10600 5050 50  0000 C CNN
+F 1 "CONN_01X08" V 10750 5500 50  0000 C CNN
+F 2 "IUT-CONNECTIQUE:IUT-SIL-8" H 10600 5500 50  0001 C CNN
+F 3 "" H 10600 5500 50  0000 C CNN
+	1    10600 5500
+	1    0    0    1   
+$EndComp
+$Comp
+L CONN_01X10 P?
+U 1 1 587166A2
+P 10600 4400
+F 0 "P?" H 10600 3850 50  0000 C CNN
+F 1 "CONN_01X10" V 10750 4400 50  0000 C CNN
+F 2 "IUT-CONNECTIQUE:IUT-SIL-10" H 10600 4400 50  0001 C CNN
+F 3 "" H 10600 4400 50  0000 C CNN
+	1    10600 4400
+	1    0    0    1   
+$EndComp
+$Comp
+L CONN_01X06 P?
+U 1 1 587166A3
+P 8750 5600
+F 0 "P?" H 8828 5641 50  0000 L CNN
+F 1 "CONN_01X06" H 8828 5550 50  0000 L CNN
+F 2 "IUT-CONNECTIQUE:IUT-SIL-6" H 8750 5600 50  0001 C CNN
+F 3 "" H 8750 5600 50  0000 C CNN
+	1    8750 5600
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	10000 4900 10000 4250
+Wire Wire Line
+	10000 4250 10400 4250
+Wire Wire Line
+	9400 4500 9400 4750
+Wire Wire Line
+	9400 4500 8950 4500
+Wire Wire Line
+	9400 3950 9400 4300
+Wire Wire Line
+	9400 4300 8950 4300
+Wire Wire Line
+	10400 5250 10300 5250
+Wire Wire Line
+	10400 5450 10300 5450
+Wire Wire Line
+	10400 5650 10300 5650
+Wire Wire Line
+	10400 5850 10300 5850
+Wire Wire Line
+	8950 5750 9050 5750
+Wire Wire Line
+	8950 5550 9050 5550
+Wire Wire Line
+	8950 5350 9050 5350
+Wire Wire Line
+	10300 4750 10400 4750
+Wire Wire Line
+	10300 4550 10400 4550
+Wire Wire Line
+	10300 4350 10400 4350
+Wire Wire Line
+	10400 4150 10300 4150
+Wire Wire Line
+	10400 3950 10300 3950
+Wire Wire Line
+	8950 4200 9050 4200
+Wire Wire Line
+	750  7200 750  7400
+Wire Wire Line
+	1350 7500 1350 7200
+Wire Wire Line
+	1050 7200 1050 7400
+Wire Wire Line
+	8950 4100 9050 4100
+Wire Wire Line
+	8950 4700 9050 4700
+Wire Wire Line
+	10400 4050 10300 4050
+Wire Wire Line
+	10300 4450 10400 4450
+Wire Wire Line
+	10400 4650 10300 4650
+Wire Wire Line
+	10400 4850 10300 4850
+Wire Wire Line
+	8950 5450 9050 5450
+Wire Wire Line
+	8950 5650 9050 5650
+Wire Wire Line
+	8950 5850 9050 5850
+Wire Wire Line
+	10400 5750 10300 5750
+Wire Wire Line
+	10400 5550 10300 5550
+Wire Wire Line
+	10400 5350 10300 5350
+Wire Wire Line
+	10400 5150 10300 5150
+Wire Wire Line
+	9550 3950 9550 4400
+Wire Wire Line
+	9550 4400 8950 4400
+Wire Wire Line
+	9400 4600 8950 4600
+Connection ~ 9400 4600
+NoConn ~ 10400 5150
+NoConn ~ 8950 5350
+$Comp
+L CONN_01X13 P?
+U 1 1 587166A4
+P 1000 4150
+F 0 "P?" H 1000 4850 50  0000 C CNN
+F 1 "CONN_01X13" V 1100 4150 50  0000 C CNN
+F 2 "" H 1000 4150 50  0000 C CNN
+F 3 "" H 1000 4150 50  0000 C CNN
+	1    1000 4150
+	-1   0    0    1   
+$EndComp
+$Comp
+L CONN_01X03 P?
+U 1 1 587166A5
+P 950 1950
+F 0 "P?" H 950 2150 50  0000 C CNN
+F 1 "CONN_01X03" V 1050 1950 50  0000 C CNN
+F 2 "" H 950 1950 50  0000 C CNN
+F 3 "" H 950 1950 50  0000 C CNN
+	1    950  1950
+	0    -1   -1   0   
+$EndComp
+$Comp
+L CONN_01X04 P?
+U 1 1 587166A6
+P 1000 5400
+F 0 "P?" H 1000 5650 50  0000 C CNN
+F 1 "CONN_01X04" V 1100 5400 50  0000 C CNN
+F 2 "" H 1000 5400 50  0000 C CNN
+F 3 "" H 1000 5400 50  0000 C CNN
+	1    1000 5400
+	-1   0    0    1   
+$EndComp
+$Comp
+L CONN_01X04 P?
+U 1 1 587166A7
+P 1000 6100
+F 0 "P?" H 1000 6350 50  0000 C CNN
+F 1 "CONN_01X04" V 1100 6100 50  0000 C CNN
+F 2 "" H 1000 6100 50  0000 C CNN
+F 3 "" H 1000 6100 50  0000 C CNN
+	1    1000 6100
+	-1   0    0    1   
+$EndComp
+Text Notes 5850 1450 0    60   ~ 0
+IMU
+Text Notes 600  700  0    60   ~ 0
+R/C VOIE A
+Text Notes 600  1750 0    60   ~ 0
+R/C VOIE B
+Text Notes 600  3400 0    60   ~ 0
+Controleur Moteur
+Text Notes 600  5850 0    60   ~ 0
+Encoder Moteur B\n
+Text Notes 600  5100 0    60   ~ 0
+Encoder Moteur A
+Text Notes 2800 1050 0    60   ~ 0
+Led M/A
+Text Notes 2800 1600 0    60   ~ 0
+Led Wifi
+Text Notes 2800 2150 0    60   ~ 0
+Led Erreur
+Text Notes 4400 5950 0    60   ~ 0
+ESP_8266
+$Comp
+L R R?
+U 1 1 587166A8
+P 3650 850
+F 0 "R?" V 3730 850 50  0000 C CNN
+F 1 "100" V 3650 850 50  0000 C CNN
+F 2 "" V 3580 850 50  0000 C CNN
+F 3 "" H 3650 850 50  0000 C CNN
+	1    3650 850 
+	0    1    -1   0   
+$EndComp
+Wire Wire Line
+	3400 1150 4400 1150
+Wire Wire Line
+	3800 850  4500 850 
+Text Label 3400 1100 0    60   ~ 0
+LED_M/A
+Text Label 3400 1650 0    60   ~ 0
+LED_WIFI
+Wire Wire Line
+	3400 1700 4200 1700
+Wire Wire Line
+	3400 1700 3400 1650
+Text Label 3400 2200 0    60   ~ 0
+LED_ERR
+Wire Wire Line
+	4000 2250 3400 2250
+Wire Wire Line
+	3400 2250 3400 2200
+Wire Wire Line
+	3400 1150 3400 1100
+Text Notes 4500 4400 0    60   ~ 0
+DF-BLUETOOTHV3
+$Comp
+L CONN_01X07 P?
+U 1 1 587166A9
+P 4200 4850
+F 0 "P?" H 4200 5250 50  0000 C CNN
+F 1 "CONN_01X07" V 4300 4850 50  0000 C CNN
+F 2 "" H 4200 4850 50  0000 C CNN
+F 3 "" H 4200 4850 50  0000 C CNN
+	1    4200 4850
+	-1   0    0    1   
+$EndComp
+Text Label 4700 5150 0    60   ~ 0
++3.3V
+Wire Wire Line
+	4400 5150 4700 5150
+$Comp
+L GND #PWR?
+U 1 1 587166AA
+P 4500 5050
+F 0 "#PWR?" H 4500 4800 50  0001 C CNN
+F 1 "GND" H 4500 4900 50  0000 C CNN
+F 2 "" H 4500 5050 50  0000 C CNN
+F 3 "" H 4500 5050 50  0000 C CNN
+	1    4500 5050
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	4400 5050 4500 5050
+Text Label 4700 4950 0    60   ~ 0
+BTV3_TXD
+Wire Wire Line
+	4400 4950 4700 4950
+Text Label 4700 4850 0    60   ~ 0
+BTV3_RXD
+Wire Wire Line
+	4400 4850 4700 4850
+NoConn ~ 4400 4750
+$Comp
+L CONN_01X04 P?
+U 1 1 587166AB
+P 5800 1950
+F 0 "P?" H 5800 2200 50  0000 C CNN
+F 1 "CONN_01X04" V 5900 1950 50  0000 C CNN
+F 2 "" H 5800 1950 50  0000 C CNN
+F 3 "" H 5800 1950 50  0000 C CNN
+	1    5800 1950
+	-1   0    0    1   
+$EndComp
+Text Label 6300 2100 0    60   ~ 0
++3.3V
+$Comp
+L GND #PWR?
+U 1 1 587166AC
+P 6100 2000
+F 0 "#PWR?" H 6100 1750 50  0001 C CNN
+F 1 "GND" H 6100 1850 50  0000 C CNN
+F 2 "" H 6100 2000 50  0000 C CNN
+F 3 "" H 6100 2000 50  0000 C CNN
+	1    6100 2000
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	6000 2000 6100 2000
+Wire Wire Line
+	6000 1900 6300 1900
+Wire Wire Line
+	6000 1800 6300 1800
+Text Label 6300 1800 0    60   ~ 0
+IMU_SDA
+Text Label 6300 1900 0    60   ~ 0
+IMU_SCL
+$Comp
+L GND #PWR?
+U 1 1 587166AE
+P 1650 2500
+F 0 "#PWR?" H 1650 2250 50  0001 C CNN
+F 1 "GND" H 1650 2350 50  0000 C CNN
+F 2 "" H 1650 2500 50  0000 C CNN
+F 3 "" H 1650 2500 50  0000 C CNN
+	1    1650 2500
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	850  2500 1650 2500
+$Comp
+L +5V #PWR?
+U 1 1 587166AF
+P 1650 2300
+F 0 "#PWR?" H 1650 2150 50  0001 C CNN
+F 1 "+5V" H 1650 2440 50  0000 C CNN
+F 2 "" H 1650 2300 50  0000 C CNN
+F 3 "" H 1650 2300 50  0000 C CNN
+	1    1650 2300
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	850  2500 850  2150
+Wire Wire Line
+	1650 2300 950  2300
+Wire Wire Line
+	950  2300 950  2150
+Wire Wire Line
+	1050 2150 1750 2150
+Text Label 1750 2150 0    60   ~ 0
+PWM_INPUT_Y
+$Comp
+L CONN_01X03 P?
+U 1 1 587166B0
+P 950 900
+F 0 "P?" H 950 1100 50  0000 C CNN
+F 1 "CONN_01X03" V 1050 900 50  0000 C CNN
+F 2 "" H 950 900 50  0000 C CNN
+F 3 "" H 950 900 50  0000 C CNN
+	1    950  900 
+	0    -1   -1   0   
+$EndComp
+$Comp
+L GND #PWR?
+U 1 1 587166B1
+P 1650 1450
+F 0 "#PWR?" H 1650 1200 50  0001 C CNN
+F 1 "GND" H 1650 1300 50  0000 C CNN
+F 2 "" H 1650 1450 50  0000 C CNN
+F 3 "" H 1650 1450 50  0000 C CNN
+	1    1650 1450
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	850  1450 1650 1450
+$Comp
+L +5V #PWR?
+U 1 1 587166B2
+P 1650 1250
+F 0 "#PWR?" H 1650 1100 50  0001 C CNN
+F 1 "+5V" H 1650 1390 50  0000 C CNN
+F 2 "" H 1650 1250 50  0000 C CNN
+F 3 "" H 1650 1250 50  0000 C CNN
+	1    1650 1250
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	850  1450 850  1100
+Wire Wire Line
+	1650 1250 950  1250
+Wire Wire Line
+	950  1250 950  1100
+Wire Wire Line
+	1050 1100 1750 1100
+Text Label 1750 1100 0    60   ~ 0
+PWM_INPUT_X
+$Comp
+L +5V #PWR?
+U 1 1 587166B3
+P 3400 850
+F 0 "#PWR?" H 3400 700 50  0001 C CNN
+F 1 "+5V" H 3400 990 50  0000 C CNN
+F 2 "" H 3400 850 50  0000 C CNN
+F 3 "" H 3400 850 50  0000 C CNN
+	1    3400 850 
+	0    -1   1    0   
+$EndComp
+Wire Wire Line
+	3500 850  3400 850 
+$Comp
+L R R?
+U 1 1 587166B4
+P 3650 1400
+F 0 "R?" V 3730 1400 50  0000 C CNN
+F 1 "100" V 3650 1400 50  0000 C CNN
+F 2 "" V 3580 1400 50  0000 C CNN
+F 3 "" H 3650 1400 50  0000 C CNN
+	1    3650 1400
+	0    1    -1   0   
+$EndComp
+Wire Wire Line
+	3800 1400 4300 1400
+$Comp
+L +5V #PWR?
+U 1 1 587166B5
+P 3400 1400
+F 0 "#PWR?" H 3400 1250 50  0001 C CNN
+F 1 "+5V" H 3400 1540 50  0000 C CNN
+F 2 "" H 3400 1400 50  0000 C CNN
+F 3 "" H 3400 1400 50  0000 C CNN
+	1    3400 1400
+	0    -1   1    0   
+$EndComp
+Wire Wire Line
+	3500 1400 3400 1400
+$Comp
+L R R?
+U 1 1 587166B6
+P 3700 1950
+F 0 "R?" V 3780 1950 50  0000 C CNN
+F 1 "100" V 3700 1950 50  0000 C CNN
+F 2 "" V 3630 1950 50  0000 C CNN
+F 3 "" H 3700 1950 50  0000 C CNN
+	1    3700 1950
+	0    1    -1   0   
+$EndComp
+Wire Wire Line
+	3850 1950 4100 1950
+$Comp
+L +5V #PWR?
+U 1 1 587166B7
+P 3450 1950
+F 0 "#PWR?" H 3450 1800 50  0001 C CNN
+F 1 "+5V" H 3450 2090 50  0000 C CNN
+F 2 "" H 3450 1950 50  0000 C CNN
+F 3 "" H 3450 1950 50  0000 C CNN
+	1    3450 1950
+	0    -1   1    0   
+$EndComp
+Wire Wire Line
+	3550 1950 3450 1950
+NoConn ~ 4400 4650
+$Comp
+L CONN_01X06 P?
+U 1 1 587166B8
+P 4250 2550
+F 0 "P?" H 4250 2900 50  0000 C CNN
+F 1 "CONN_01X06" V 4350 2550 50  0000 C CNN
+F 2 "" H 4250 2550 50  0000 C CNN
+F 3 "" H 4250 2550 50  0000 C CNN
+	1    4250 2550
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	4000 2250 4000 2350
+Wire Wire Line
+	4100 1950 4100 2350
+Wire Wire Line
+	4200 1700 4200 2350
+Wire Wire Line
+	4300 1400 4300 2350
+Wire Wire Line
+	4400 1150 4400 2350
+Wire Wire Line
+	4500 850  4500 2350
+Text Notes 4050 2850 0    60   ~ 0
+LED PANEL\n
+Wire Wire Line
+	6000 2100 6300 2100
+NoConn ~ 4400 4550
+$Comp
+L GND #PWR?
+U 1 1 587166B9
+P 1600 3550
+F 0 "#PWR?" H 1600 3300 50  0001 C CNN
+F 1 "GND" H 1600 3400 50  0000 C CNN
+F 2 "" H 1600 3550 50  0000 C CNN
+F 3 "" H 1600 3550 50  0000 C CNN
+	1    1600 3550
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	1600 3550 1200 3550
+Wire Wire Line
+	1200 3650 1850 3650
+Text Label 1850 3650 0    60   ~ 0
+POWER
+Wire Wire Line
+	1200 3750 1850 3750
+Text Label 1850 3750 0    60   ~ 0
+VDD
+Wire Wire Line
+	1200 3850 1850 3850
+Text Label 1850 3850 0    60   ~ 0
+M1EN
+Wire Wire Line
+	1200 3950 1850 3950
+Text Label 1850 3950 0    60   ~ 0
+M1INA
+Wire Wire Line
+	1200 4050 1850 4050
+Text Label 1850 4050 0    60   ~ 0
+M1INB
+Wire Wire Line
+	1200 4150 1850 4150
+Text Label 1850 4150 0    60   ~ 0
+M1PWM
+Wire Wire Line
+	1200 4250 1850 4250
+Text Label 1850 4250 0    60   ~ 0
+M1CS
+Wire Wire Line
+	1200 4350 1850 4350
+Text Label 1850 4350 0    60   ~ 0
+M2EN
+Wire Wire Line
+	1200 4450 1850 4450
+Text Label 1850 4450 0    60   ~ 0
+M2INA
+Wire Wire Line
+	1200 4550 1850 4550
+Text Label 1850 4550 0    60   ~ 0
+M2INB
+Wire Wire Line
+	1200 4650 1850 4650
+Text Label 1850 4650 0    60   ~ 0
+M2PWM
+Wire Wire Line
+	1200 4750 1850 4750
+Text Label 1850 4750 0    60   ~ 0
+M2CS
+$EndSCHEMATC

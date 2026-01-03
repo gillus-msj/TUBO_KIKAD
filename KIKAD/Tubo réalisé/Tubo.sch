@@ -1,0 +1,2505 @@
+EESchema Schematic File Version 2
+LIBS:power
+LIBS:device
+LIBS:transistors
+LIBS:conn
+LIBS:linear
+LIBS:regul
+LIBS:74xx
+LIBS:cmos4000
+LIBS:adc-dac
+LIBS:memory
+LIBS:xilinx
+LIBS:microcontrollers
+LIBS:dsp
+LIBS:microchip
+LIBS:analog_switches
+LIBS:motorola
+LIBS:texas
+LIBS:intel
+LIBS:audio
+LIBS:interface
+LIBS:digital-audio
+LIBS:philips
+LIBS:display
+LIBS:cypress
+LIBS:siliconi
+LIBS:opto
+LIBS:atmel
+LIBS:contrib
+LIBS:valves
+LIBS:ESP8266
+LIBS:Tubo-cache
+EELAYER 25 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title "TUBO Interconnexion board"
+Date "6 Janvier 2017"
+Rev "1.0"
+Comp ""
+Comment1 "Auteur : GMSJ"
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L CONN_02X35 CN11
+U 1 1 569CE094
+P 8750 2450
+F 0 "CN11" H 8750 4250 50  0000 C CNN
+F 1 "CONN_02X35" V 8750 2450 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_2x35_Pitch2.54mm" H 8750 2200 50  0001 C CNN
+F 3 "" H 8750 2200 50  0000 C CNN
+	1    8750 2450
+	1    0    0    -1  
+$EndComp
+$Comp
+L CONN_02X35 CN12
+U 1 1 569CE117
+P 10450 2450
+F 0 "CN12" H 10450 4250 50  0000 C CNN
+F 1 "CONN_02X35" V 10450 2450 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_2x35_Pitch2.54mm" H 10450 2200 50  0001 C CNN
+F 3 "" H 10450 2200 50  0000 C CNN
+	1    10450 2450
+	1    0    0    -1  
+$EndComp
+Text Label 8250 750  2    60   ~ 0
+PC10
+Text Label 8500 850  2    60   ~ 0
+PC12
+Text Label 8500 950  2    60   ~ 0
+VDD
+Text Label 8500 1050 2    60   ~ 0
+BOOT0
+Text Label 8500 1150 2    60   ~ 0
+PF6
+Text Label 8500 1250 2    60   ~ 0
+PF7
+Text Label 8500 1350 2    60   ~ 0
+PA13
+Text Label 8500 1450 2    60   ~ 0
+PA14
+Text Label 8500 1550 2    60   ~ 0
+PA15
+Text Label 8200 1650 2    60   ~ 0
+GND
+Text Label 8500 1750 2    60   ~ 0
+PB7
+Text Label 8500 1850 2    60   ~ 0
+PC13
+Text Label 8500 1950 2    60   ~ 0
+PC14
+Text Label 8500 2050 2    60   ~ 0
+PC15
+Text Label 8500 2150 2    60   ~ 0
+PH0
+Text Label 8500 2250 2    60   ~ 0
+PH1
+Text Label 8500 2350 2    60   ~ 0
+VBAT
+Text Label 8250 2450 2    60   ~ 0
+PC2
+Text Label 8250 2550 2    60   ~ 0
+PC3
+Text Label 8500 2650 2    60   ~ 0
+PD4
+Text Label 8250 2750 2    60   ~ 0
+PD5
+Text Label 8250 2850 2    60   ~ 0
+PD6
+Text Label 8500 2950 2    60   ~ 0
+PD7
+Text Label 8500 3050 2    60   ~ 0
+PE3
+Text Label 8250 3150 2    60   ~ 0
+GND
+Text Label 8250 3250 2    60   ~ 0
+PF1
+Text Label 8500 3350 2    60   ~ 0
+PF0
+Text Label 8500 3450 2    60   ~ 0
+PD1
+Text Label 8250 3550 2    60   ~ 0
+PD0
+Text Label 8250 3650 2    60   ~ 0
+PG0
+Text Label 8250 3850 2    60   ~ 0
+PG9
+Text Label 8300 3950 2    60   ~ 0
+PG12
+Text Label 8500 4150 2    60   ~ 0
+PD9
+Text Label 9250 750  0    60   ~ 0
+PC11
+Text Label 9000 850  0    60   ~ 0
+PD2
+Text Label 9250 950  0    60   ~ 0
+E5V
+Text Label 9250 1050 0    60   ~ 0
+GND
+Text Label 9000 1250 0    60   ~ 0
+IOREF
+Text Label 9000 1350 0    60   ~ 0
+RESET
+Text Label 8950 1450 0    60   ~ 0
++3V3
+Text Label 9000 1550 0    60   ~ 0
++5V_OUT
+Text Label 9250 1650 0    60   ~ 0
+GND
+Text Label 9250 1750 0    60   ~ 0
+GND
+Text Label 9000 1850 0    60   ~ 0
+VIN
+Text Label 9250 2050 0    60   ~ 0
+PA0
+Text Label 9250 2150 0    60   ~ 0
+PA1
+Text Label 9000 2250 0    60   ~ 0
+PA4
+Text Label 9000 2350 0    60   ~ 0
+PB0
+Text Label 9000 2450 0    60   ~ 0
+PC1
+Text Label 9250 2550 0    60   ~ 0
+PC0
+Text Label 9250 2650 0    60   ~ 0
+PD3
+Text Label 9000 2750 0    60   ~ 0
+PG2
+Text Label 9000 2850 0    60   ~ 0
+PG3
+Text Label 9000 2950 0    60   ~ 0
+PE2
+Text Label 9000 3050 0    60   ~ 0
+PE4
+Text Label 9250 3150 0    60   ~ 0
+PE5
+Text Label 9250 3250 0    60   ~ 0
+PF2
+Text Label 9250 3350 0    60   ~ 0
+PF8
+Text Label 9250 3450 0    60   ~ 0
+PF9
+Text Label 9000 3550 0    60   ~ 0
+PG1
+Text Label 9250 3650 0    60   ~ 0
+GND
+Text Label 9250 3750 0    60   ~ 0
+PE6
+Text Label 9250 3850 0    60   ~ 0
+PG15
+Text Label 9250 3950 0    60   ~ 0
+PG10
+Text Label 9000 4050 0    60   ~ 0
+PG13
+Text Label 9000 4150 0    60   ~ 0
+PG11
+Text Label 9900 750  2    60   ~ 0
+PC9
+Text Label 9900 850  2    60   ~ 0
+PB8
+Text Label 9900 950  2    60   ~ 0
+PB9
+Text Label 10200 1050 2    60   ~ 0
+AVDD
+Text Label 9900 1150 2    60   ~ 0
+GND
+Text Label 9900 1250 2    60   ~ 0
+PA5
+Text Label 9900 1350 2    60   ~ 0
+PA6
+Text Label 9900 1450 2    60   ~ 0
+PA7
+Text Label 9900 1550 2    60   ~ 0
+PB6
+Text Label 10200 1650 2    60   ~ 0
+PC7
+Text Label 9900 1750 2    60   ~ 0
+PA9
+Text Label 9900 1850 2    60   ~ 0
+PA8
+Text Label 10200 1950 2    60   ~ 0
+PB10
+Text Label 9900 2050 2    60   ~ 0
+PB4
+Text Label 10200 2150 2    60   ~ 0
+PB5
+Text Label 9900 2250 2    60   ~ 0
+PB3
+Text Label 10200 2350 2    60   ~ 0
+PA10
+Text Label 10200 2450 2    60   ~ 0
+PA2
+Text Label 9900 2550 2    60   ~ 0
+PA3
+Text Label 9900 2650 2    60   ~ 0
+GND
+Text Label 10200 2750 2    60   ~ 0
+PD13
+Text Label 9900 2850 2    60   ~ 0
+PD12
+Text Label 9900 2950 2    60   ~ 0
+PD11
+Text Label 9900 3050 2    60   ~ 0
+PE10
+Text Label 10200 3150 2    60   ~ 0
+PE12
+Text Label 9900 3250 2    60   ~ 0
+PE14
+Text Label 9900 3350 2    60   ~ 0
+PE15
+Text Label 10200 3450 2    60   ~ 0
+PE13
+Text Label 10200 3550 2    60   ~ 0
+PF13
+Text Label 10200 3650 2    60   ~ 0
+PF12
+Text Label 9900 3750 2    60   ~ 0
+PG14
+Text Label 9900 3850 2    60   ~ 0
+GND
+Text Label 10200 3950 2    60   ~ 0
+PD10
+Text Label 10200 4050 2    60   ~ 0
+PG7
+Text Label 10200 4150 2    60   ~ 0
+PG4
+Text Label 10700 4150 0    60   ~ 0
+PG6
+Text Label 10700 4050 0    60   ~ 0
+PG5
+Text Label 10950 750  0    60   ~ 0
+PC8
+Text Label 10950 850  0    60   ~ 0
+PC6
+Text Label 10950 950  0    60   ~ 0
+PC5
+Text Label 10950 1050 0    60   ~ 0
+U5V
+Text Label 10700 1150 0    60   ~ 0
+PD8
+Text Label 10700 1250 0    60   ~ 0
+PA12
+Text Label 10700 1350 0    60   ~ 0
+PA11
+Text Label 10950 1450 0    60   ~ 0
+PB12
+Text Label 10700 1550 0    60   ~ 0
+PB11
+Text Label 10950 1650 0    60   ~ 0
+GND
+Text Label 10700 1750 0    60   ~ 0
+PB2
+Text Label 10700 1850 0    60   ~ 0
+PB1
+Text Label 10700 1950 0    60   ~ 0
+PB15
+Text Label 10700 2050 0    60   ~ 0
+PB14
+Text Label 10700 2150 0    60   ~ 0
+PB13
+Text Label 10700 2250 0    60   ~ 0
+AGND
+Text Label 10700 2350 0    60   ~ 0
+PC4
+Text Label 10700 2450 0    60   ~ 0
+PF5
+Text Label 10700 2550 0    60   ~ 0
+PF4
+Text Label 10950 2650 0    60   ~ 0
+PE8
+Text Label 10700 2750 0    60   ~ 0
+PF10
+Text Label 10950 2850 0    60   ~ 0
+PE7
+Text Label 10700 2950 0    60   ~ 0
+PD14
+Text Label 10700 3050 0    60   ~ 0
+PD15
+Text Label 10700 3150 0    60   ~ 0
+PF14
+Text Label 10950 3250 0    60   ~ 0
+PE9
+Text Label 10950 3350 0    60   ~ 0
+GND
+Text Label 10700 3450 0    60   ~ 0
+PE11
+Text Label 10700 3550 0    60   ~ 0
+PF3
+Text Label 10700 3650 0    60   ~ 0
+PF15
+Text Label 10700 3750 0    60   ~ 0
+PF11
+Text Label 10700 3850 0    60   ~ 0
+PE0
+Text Label 10700 3950 0    60   ~ 0
+PG8
+$Comp
+L CONN_01X13 P149
+U 1 1 58720E93
+P 700 6850
+F 0 "P149" H 700 7550 50  0000 C CNN
+F 1 "CONN_01X13" V 800 6850 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x13_Pitch2.54mm" H 700 6850 50  0001 C CNN
+F 3 "" H 700 6850 50  0000 C CNN
+	1    700  6850
+	-1   0    0    1   
+$EndComp
+$Comp
+L CONN_01X03 P148
+U 1 1 58720E94
+P 950 1850
+F 0 "P148" H 950 2050 50  0000 C CNN
+F 1 "CONN_01X03" V 1050 1850 50  0000 C CNN
+F 2 "Connectors_Molex:Molex_KK-6410-03_03x2.54mm_Straight" H 950 1850 50  0001 C CNN
+F 3 "" H 950 1850 50  0000 C CNN
+	1    950  1850
+	0    -1   -1   0   
+$EndComp
+Text Notes 4300 2850 0    60   ~ 0
+IMU
+Text Notes 600  600  0    60   ~ 0
+R/C VOIE A
+Text Notes 600  1650 0    60   ~ 0
+R/C VOIE B
+Text Notes 600  6150 0    60   ~ 0
+Controleur Moteur
+Text Notes 9100 6600 0    60   ~ 0
+Encoder Moteur B\n
+Text Notes 2300 2000 0    60   ~ 0
+Led M/A
+Text Notes 2300 2350 0    60   ~ 0
+Led Wifi
+Text Notes 2300 2700 0    60   ~ 0
+Led Erreur
+Text Notes 3650 6300 0    60   ~ 0
+ESP_8266
+$Comp
+L R R1
+U 1 1 58720E97
+P 2900 1800
+F 0 "R1" V 2980 1800 50  0000 C CNN
+F 1 "220" V 2900 1800 50  0000 C CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 2830 1800 50  0001 C CNN
+F 3 "" H 2900 1800 50  0000 C CNN
+	1    2900 1800
+	0    1    -1   0   
+$EndComp
+Text Label 2800 2000 0    60   ~ 0
+PG15
+Text Label 2800 2350 0    60   ~ 0
+PG10
+Text Label 2800 2700 0    60   ~ 0
+PG12
+Text Notes 1000 2850 0    60   ~ 0
+DF-BLUETOOTHV3
+$Comp
+L CONN_01X07 P152
+U 1 1 58720E98
+P 700 3400
+F 0 "P152" H 700 3800 50  0000 C CNN
+F 1 "CONN_01X07" V 800 3400 50  0000 C CNN
+F 2 "Socket_Strips:Socket_Strip_Straight_1x07" H 700 3400 50  0001 C CNN
+F 3 "" H 700 3400 50  0000 C CNN
+	1    700  3400
+	-1   0    0    1   
+$EndComp
+$Comp
+L GND #PWR01
+U 1 1 58720E99
+P 1750 2900
+F 0 "#PWR01" H 1750 2650 50  0001 C CNN
+F 1 "GND" H 1750 2750 50  0000 C CNN
+F 2 "" H 1750 2900 50  0000 C CNN
+F 3 "" H 1750 2900 50  0000 C CNN
+	1    1750 2900
+	0    -1   -1   0   
+$EndComp
+Text Label 1200 3500 0    60   ~ 0
+BTV3_TXD
+Text Label 1200 3400 0    60   ~ 0
+BTV3_RXD
+NoConn ~ 900  3300
+$Comp
+L GND #PWR02
+U 1 1 58720E9B
+P 4950 1900
+F 0 "#PWR02" H 4950 1650 50  0001 C CNN
+F 1 "GND" H 4950 1750 50  0000 C CNN
+F 2 "" H 4950 1900 50  0000 C CNN
+F 3 "" H 4950 1900 50  0000 C CNN
+	1    4950 1900
+	1    0    0    -1  
+$EndComp
+Text Label 7100 3000 0    60   ~ 0
+IMU_SDA
+Text Label 7100 3100 0    60   ~ 0
+IMU_SCL
+$Comp
+L GND #PWR03
+U 1 1 58720E9D
+P 1650 2500
+F 0 "#PWR03" H 1650 2250 50  0001 C CNN
+F 1 "GND" H 1650 2350 50  0000 C CNN
+F 2 "" H 1650 2500 50  0000 C CNN
+F 3 "" H 1650 2500 50  0000 C CNN
+	1    1650 2500
+	0    -1   -1   0   
+$EndComp
+$Comp
+L +5V #PWR04
+U 1 1 58720E9E
+P 1650 2200
+F 0 "#PWR04" H 1650 2050 50  0001 C CNN
+F 1 "+5V" H 1650 2340 50  0000 C CNN
+F 2 "" H 1650 2200 50  0000 C CNN
+F 3 "" H 1650 2200 50  0000 C CNN
+	1    1650 2200
+	0    1    1    0   
+$EndComp
+Text Label 1200 2050 0    60   ~ 0
+PWM_INPUT_Y
+$Comp
+L CONN_01X03 P147
+U 1 1 58720E9F
+P 950 800
+F 0 "P147" H 950 1000 50  0000 C CNN
+F 1 "CONN_01X03" V 1050 800 50  0000 C CNN
+F 2 "Connectors_Molex:Molex_KK-6410-03_03x2.54mm_Straight" H 950 800 50  0001 C CNN
+F 3 "" H 950 800 50  0000 C CNN
+	1    950  800 
+	0    -1   -1   0   
+$EndComp
+Text Label 1250 1000 0    60   ~ 0
+PWM_INPUT_X
+$Comp
+L R R2
+U 1 1 58720EA3
+P 2900 2150
+F 0 "R2" V 2980 2150 50  0000 C CNN
+F 1 "220" V 2900 2150 50  0000 C CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 2830 2150 50  0001 C CNN
+F 3 "" H 2900 2150 50  0000 C CNN
+	1    2900 2150
+	0    1    -1   0   
+$EndComp
+$Comp
+L R R3
+U 1 1 58720EA5
+P 2900 2500
+F 0 "R3" V 2980 2500 50  0000 C CNN
+F 1 "220" V 2900 2500 50  0000 C CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 2830 2500 50  0001 C CNN
+F 3 "" H 2900 2500 50  0000 C CNN
+	1    2900 2500
+	0    1    -1   0   
+$EndComp
+$Comp
+L CONN_01X06 P156
+U 1 1 58720EA7
+P 3450 2900
+F 0 "P156" H 3450 3250 50  0000 C CNN
+F 1 "CONN_01X06" V 3550 2900 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x06_Pitch2.54mm" H 3450 2900 50  0001 C CNN
+F 3 "" H 3450 2900 50  0000 C CNN
+	1    3450 2900
+	0    1    1    0   
+$EndComp
+Text Notes 3200 3200 0    60   ~ 0
+LED PANEL\n
+$Comp
+L GND #PWR05
+U 1 1 58720EA8
+P 1300 6250
+F 0 "#PWR05" H 1300 6000 50  0001 C CNN
+F 1 "GND" H 1300 6100 50  0000 C CNN
+F 2 "" H 1300 6250 50  0000 C CNN
+F 3 "" H 1300 6250 50  0000 C CNN
+	1    1300 6250
+	0    -1   -1   0   
+$EndComp
+Text Label 1550 6350 0    60   ~ 0
+POWER
+Text Label 1550 6550 0    60   ~ 0
+M1EN
+Text Label 1550 6650 0    60   ~ 0
+M1INA
+Text Label 1550 6750 0    60   ~ 0
+M1INB
+Text Label 1550 6850 0    60   ~ 0
+M1PWM
+Text Label 1550 6950 0    60   ~ 0
+M1CS
+Text Label 1550 7050 0    60   ~ 0
+M2EN
+Text Label 1550 7150 0    60   ~ 0
+M2INA
+Text Label 1550 7250 0    60   ~ 0
+M2INB
+Text Label 1550 7350 0    60   ~ 0
+M2PWM
+Text Label 1550 7450 0    60   ~ 0
+M2CS
+Text Label 9650 6750 0    60   ~ 0
+ENC_A_PWM_IN_1
+Text Label 9650 6850 0    60   ~ 0
+ENC_A_PWM_IN_2
+Text Label 9650 6950 0    60   ~ 0
+ENC_B_PWM_IN_1
+Text Label 9650 7050 0    60   ~ 0
+ENC_B_PWM_IN_2
+Text Label 10650 6750 0    60   ~ 0
+PA5
+Text Label 10650 6850 0    60   ~ 0
+PB3
+Text Label 10650 6950 0    60   ~ 0
+PA0
+Text Label 10650 7050 0    60   ~ 0
+PA1
+Text Label 2000 1000 0    60   ~ 0
+PB6
+Text Label 2000 2050 0    60   ~ 0
+PB4
+Text Label 1800 3400 0    60   ~ 0
+PG14
+Text Label 1800 3500 0    60   ~ 0
+PG9
+Text Notes 1850 3800 0    60   ~ 0
+Croisé
+Text Notes 1400 3800 0    60   ~ 0
+USART 6
+Text Label 7650 3000 0    60   ~ 0
+PB9
+Text Label 7650 3100 0    60   ~ 0
+PB8
+Text Label 2150 6650 0    60   ~ 0
+PC6
+Text Label 2150 6750 0    60   ~ 0
+PC8
+Text Label 2150 7150 0    60   ~ 0
+PC9
+Text Label 2150 7250 0    60   ~ 0
+PB12
+Text Label 2150 6850 0    60   ~ 0
+PA8
+Text Label 2150 7350 0    60   ~ 0
+PA9
+$Comp
+L CONN_01X10 P153
+U 1 1 58742167
+P 3700 6950
+F 0 "P153" H 3700 7500 50  0000 C CNN
+F 1 "CONN_01X10" V 3800 6950 50  0000 C CNN
+F 2 "Socket_Strips:Socket_Strip_Straight_1x10" H 3700 6950 50  0001 C CNN
+F 3 "" H 3700 6950 50  0000 C CNN
+	1    3700 6950
+	1    0    0    -1  
+$EndComp
+$Comp
+L CONN_01X10 P154
+U 1 1 58742369
+P 4100 6950
+F 0 "P154" H 4100 7500 50  0000 C CNN
+F 1 "CONN_01X10" V 4200 6950 50  0000 C CNN
+F 2 "Socket_Strips:Socket_Strip_Straight_1x10" H 4100 6950 50  0001 C CNN
+F 3 "" H 4100 6950 50  0000 C CNN
+	1    4100 6950
+	-1   0    0    1   
+$EndComp
+Text Notes 4350 6500 0    60   ~ 0
+TX
+Text Notes 4800 6500 0    60   ~ 0
+USART2_RX
+Text Label 4600 6600 0    60   ~ 0
+PD5
+Text Notes 4350 6600 0    60   ~ 0
+RX
+Text Notes 4800 6600 0    60   ~ 0
+USART2_TX
+NoConn ~ 4300 6700
+NoConn ~ 4300 6800
+NoConn ~ 4300 6900
+Text Notes 4350 7000 0    60   ~ 0
+TX_SERIAL1
+NoConn ~ 4300 7100
+NoConn ~ 4300 7200
+NoConn ~ 4300 7300
+$Comp
+L GND #PWR06
+U 1 1 58745A37
+P 4500 7400
+F 0 "#PWR06" H 4500 7150 50  0001 C CNN
+F 1 "GND" H 4500 7250 50  0000 C CNN
+F 2 "" H 4500 7400 50  0000 C CNN
+F 3 "" H 4500 7400 50  0000 C CNN
+	1    4500 7400
+	0    -1   -1   0   
+$EndComp
+NoConn ~ 3500 6500
+NoConn ~ 3500 6600
+NoConn ~ 3500 6700
+NoConn ~ 3500 6800
+NoConn ~ 3500 6900
+NoConn ~ 3500 7000
+NoConn ~ 3500 7100
+$Comp
+L GND #PWR07
+U 1 1 587462A8
+P 3050 7600
+F 0 "#PWR07" H 3050 7350 50  0001 C CNN
+F 1 "GND" H 3050 7450 50  0000 C CNN
+F 2 "" H 3050 7600 50  0000 C CNN
+F 3 "" H 3050 7600 50  0000 C CNN
+	1    3050 7600
+	0    1    1    0   
+$EndComp
+Text Label 3200 7200 0    60   ~ 0
+Vbatt
+NoConn ~ 8500 950 
+NoConn ~ 8500 1050
+NoConn ~ 8500 1150
+NoConn ~ 8500 1250
+NoConn ~ 8500 1350
+NoConn ~ 8500 1450
+NoConn ~ 8500 1550
+NoConn ~ 8500 1750
+NoConn ~ 8500 1850
+NoConn ~ 8500 1950
+NoConn ~ 8500 2050
+NoConn ~ 8500 2150
+NoConn ~ 8500 2250
+NoConn ~ 8500 2950
+NoConn ~ 8500 3050
+NoConn ~ 8500 3350
+NoConn ~ 9000 3550
+NoConn ~ 9000 3050
+NoConn ~ 9000 2950
+NoConn ~ 9000 2350
+NoConn ~ 9000 2250
+NoConn ~ 9000 1950
+NoConn ~ 9000 1850
+NoConn ~ 9000 1350
+NoConn ~ 9000 1250
+NoConn ~ 9000 1150
+NoConn ~ 10700 1750
+NoConn ~ 10700 1850
+NoConn ~ 10700 1950
+NoConn ~ 10700 2050
+NoConn ~ 10700 2250
+NoConn ~ 10700 2350
+NoConn ~ 10700 2450
+NoConn ~ 10700 2550
+NoConn ~ 10700 2750
+NoConn ~ 10700 2950
+NoConn ~ 10700 3050
+NoConn ~ 10700 3150
+NoConn ~ 10700 3650
+NoConn ~ 10700 3750
+NoConn ~ 10700 3950
+NoConn ~ 10200 3950
+NoConn ~ 10200 3650
+NoConn ~ 10200 3550
+NoConn ~ 10200 3150
+NoConn ~ 10200 2750
+NoConn ~ 10200 2450
+NoConn ~ 10200 2350
+NoConn ~ 10200 2150
+NoConn ~ 10200 1050
+NoConn ~ 10700 4050
+NoConn ~ 10700 4150
+NoConn ~ 10200 4050
+NoConn ~ 8500 4050
+Text Label 5800 900  0    60   ~ 0
+POWER
+$Comp
+L GND #PWR08
+U 1 1 5874223D
+P 7650 1400
+F 0 "#PWR08" H 7650 1150 50  0001 C CNN
+F 1 "GND" H 7650 1250 50  0000 C CNN
+F 2 "" H 7650 1400 50  0000 C CNN
+F 3 "" H 7650 1400 50  0000 C CNN
+	1    7650 1400
+	0    -1   -1   0   
+$EndComp
+$Comp
+L C C5
+U 1 1 587484E1
+P 3200 7450
+F 0 "C5" H 3225 7550 50  0000 L CNN
+F 1 "100nF" H 3225 7350 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 3238 7300 50  0001 C CNN
+F 3 "" H 3200 7450 50  0000 C CNN
+	1    3200 7450
+	1    0    0    -1  
+$EndComp
+$Comp
+L GND #PWR09
+U 1 1 58748A3E
+P 1650 1400
+F 0 "#PWR09" H 1650 1150 50  0001 C CNN
+F 1 "GND" H 1650 1250 50  0000 C CNN
+F 2 "" H 1650 1400 50  0000 C CNN
+F 3 "" H 1650 1400 50  0000 C CNN
+	1    1650 1400
+	0    -1   -1   0   
+$EndComp
+$Comp
+L +5V #PWR010
+U 1 1 58748A45
+P 1650 1100
+F 0 "#PWR010" H 1650 950 50  0001 C CNN
+F 1 "+5V" H 1650 1240 50  0000 C CNN
+F 2 "" H 1650 1100 50  0000 C CNN
+F 3 "" H 1650 1100 50  0000 C CNN
+	1    1650 1100
+	0    1    1    0   
+$EndComp
+$Comp
+L C C1
+U 1 1 58748A4D
+P 1300 1250
+F 0 "C1" H 1325 1350 50  0000 L CNN
+F 1 "100nF" H 1325 1150 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 1338 1100 50  0001 C CNN
+F 3 "" H 1300 1250 50  0000 C CNN
+	1    1300 1250
+	1    0    0    -1  
+$EndComp
+$Comp
+L GND #PWR011
+U 1 1 58749336
+P 10200 7150
+F 0 "#PWR011" H 10200 6900 50  0001 C CNN
+F 1 "GND" H 10200 7000 50  0000 C CNN
+F 2 "" H 10200 7150 50  0000 C CNN
+F 3 "" H 10200 7150 50  0000 C CNN
+	1    10200 7150
+	0    -1   -1   0   
+$EndComp
+$Comp
+L C C4
+U 1 1 58749343
+P 9750 7300
+F 0 "C4" H 9775 7400 50  0000 L CNN
+F 1 "100nF" H 9775 7200 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 9788 7150 50  0001 C CNN
+F 3 "" H 9750 7300 50  0000 C CNN
+	1    9750 7300
+	1    0    0    -1  
+$EndComp
+$Comp
+L C C6
+U 1 1 587498F0
+P 1200 3050
+F 0 "C6" H 1225 3150 50  0000 L CNN
+F 1 "100nF" H 1225 2950 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 1238 2900 50  0001 C CNN
+F 3 "" H 1200 3050 50  0000 C CNN
+	1    1200 3050
+	1    0    0    -1  
+$EndComp
+$Comp
+L PWR_FLAG #FLG012
+U 1 1 5874CFEC
+P 7650 1350
+F 0 "#FLG012" H 7650 1445 50  0001 C CNN
+F 1 "PWR_FLAG" H 7650 1530 50  0000 C CNN
+F 2 "" H 7650 1350 50  0000 C CNN
+F 3 "" H 7650 1350 50  0000 C CNN
+	1    7650 1350
+	1    0    0    -1  
+$EndComp
+Text Notes 6300 650  0    60   ~ 0
+5V Regul tsr1-2450
+$Comp
+L +5V #PWR013
+U 1 1 5874F54C
+P 7500 900
+F 0 "#PWR013" H 7500 750 50  0001 C CNN
+F 1 "+5V" H 7500 1040 50  0000 C CNN
+F 2 "" H 7500 900 50  0000 C CNN
+F 3 "" H 7500 900 50  0000 C CNN
+	1    7500 900 
+	1    0    0    -1  
+$EndComp
+Text Label 7600 900  0    60   ~ 0
+E5V
+Text Label 4500 1150 0    60   ~ 0
+POWER
+Text Notes 4650 950  0    60   ~ 0
+Mesure Batterie
+Text Label 5750 1500 0    60   ~ 0
+PC0
+Text Notes 2400 650  0    60   ~ 0
+RASPBERRY
+Text Label 3400 1100 0    60   ~ 0
+PC11
+Text Label 3400 1200 0    60   ~ 0
+PC10
+$Comp
+L GND #PWR014
+U 1 1 5878A784
+P 2800 800
+F 0 "#PWR014" H 2800 550 50  0001 C CNN
+F 1 "GND" H 2800 650 50  0000 C CNN
+F 2 "" H 2800 800 50  0000 C CNN
+F 3 "" H 2800 800 50  0000 C CNN
+	1    2800 800 
+	0    -1   -1   0   
+$EndComp
+Text Label 2700 1100 0    60   ~ 0
+USART_3_RX
+Text Label 2700 1200 0    60   ~ 0
+USART_3_TX
+$Comp
+L LM7805CT U1
+U 1 1 5878BEA5
+P 6700 950
+F 0 "U1" H 6500 1150 50  0000 C CNN
+F 1 "LM7805CT" H 6700 1150 50  0000 L CNN
+F 2 "Converters_DCDC_ACDC:DCDC-Conv_TRACO_TSR-1" H 6700 1050 50  0000 C CIN
+F 3 "" H 6700 950 50  0000 C CNN
+	1    6700 950 
+	1    0    0    -1  
+$EndComp
+$Comp
+L R R4
+U 1 1 5878D397
+P 4950 1300
+F 0 "R4" V 5030 1300 50  0000 C CNN
+F 1 "100k" V 4950 1300 50  0000 C CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 4880 1300 50  0001 C CNN
+F 3 "" H 4950 1300 50  0000 C CNN
+	1    4950 1300
+	1    0    0    -1  
+$EndComp
+$Comp
+L R R5
+U 1 1 5878D3F1
+P 4950 1700
+F 0 "R5" V 5030 1700 50  0000 C CNN
+F 1 "10k" V 4950 1700 50  0000 C CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 4880 1700 50  0001 C CNN
+F 3 "" H 4950 1700 50  0000 C CNN
+	1    4950 1700
+	1    0    0    -1  
+$EndComp
+$Comp
+L C C9
+U 1 1 5878DE68
+P 5450 1700
+F 0 "C9" H 5475 1800 50  0000 L CNN
+F 1 "1 uF" H 5475 1600 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 5488 1550 50  0001 C CNN
+F 3 "" H 5450 1700 50  0000 C CNN
+	1    5450 1700
+	1    0    0    -1  
+$EndComp
+NoConn ~ 8500 2350
+Text Label 4600 6500 0    60   ~ 0
+PD6
+Text Notes 4850 6700 0    60   ~ 0
+croisé
+NoConn ~ 10200 1650
+NoConn ~ 900  3600
+NoConn ~ 900  3700
+NoConn ~ 10700 1050
+NoConn ~ 9000 2850
+NoConn ~ 9000 2750
+NoConn ~ 10200 4150
+Text Notes 3550 4400 0    60   ~ 0
+PUSH BUTTONS
+$Comp
+L GND #PWR015
+U 1 1 587B893B
+P 4450 5650
+F 0 "#PWR015" H 4450 5400 50  0001 C CNN
+F 1 "GND" H 4450 5500 50  0000 C CNN
+F 2 "" H 4450 5650 50  0000 C CNN
+F 3 "" H 4450 5650 50  0000 C CNN
+	1    4450 5650
+	0    -1   -1   0   
+$EndComp
+$Comp
+L R R6
+U 1 1 587B89D6
+P 4350 4650
+F 0 "R6" V 4430 4650 50  0000 C CNN
+F 1 "10k" V 4350 4650 50  0000 C CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 4280 4650 50  0001 C CNN
+F 3 "" H 4350 4650 50  0000 C CNN
+	1    4350 4650
+	1    0    0    -1  
+$EndComp
+Text Label 4650 4950 0    60   ~ 0
+PE1
+$Comp
+L CONN_01X02 P2
+U 1 1 587B9C60
+P 3400 3600
+F 0 "P2" H 3400 3750 50  0000 C CNN
+F 1 "CONN_01X02" V 3500 3600 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm" H 3400 3600 50  0001 C CNN
+F 3 "" H 3400 3600 50  0000 C CNN
+	1    3400 3600
+	-1   0    0    1   
+$EndComp
+$Comp
+L GND #PWR016
+U 1 1 587B9C66
+P 3950 3850
+F 0 "#PWR016" H 3950 3600 50  0001 C CNN
+F 1 "GND" H 3950 3700 50  0000 C CNN
+F 2 "" H 3950 3850 50  0000 C CNN
+F 3 "" H 3950 3850 50  0000 C CNN
+	1    3950 3850
+	0    -1   -1   0   
+$EndComp
+$Comp
+L +5V #PWR017
+U 1 1 587B9CAD
+P 3950 3550
+F 0 "#PWR017" H 3950 3400 50  0001 C CNN
+F 1 "+5V" H 3950 3690 50  0000 C CNN
+F 2 "" H 3950 3550 50  0000 C CNN
+F 3 "" H 3950 3550 50  0000 C CNN
+	1    3950 3550
+	0    1    1    0   
+$EndComp
+$Comp
+L CONN_01X06 P3
+U 1 1 587BA3F4
+P 2500 1050
+F 0 "P3" H 2500 1400 50  0000 C CNN
+F 1 "CONN_01X06" V 2600 1050 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x06_Pitch2.54mm" H 2500 1050 50  0001 C CNN
+F 3 "" H 2500 1050 50  0000 C CNN
+	1    2500 1050
+	-1   0    0    1   
+$EndComp
+Text Label 2700 1000 0    60   ~ 0
+VCC
+Text Label 2700 800  0    60   ~ 0
+GND
+$Comp
+L CONN_01X06 P4
+U 1 1 587BCA64
+P 6850 3050
+F 0 "P4" H 6850 3400 50  0000 C CNN
+F 1 "CONN_01X06" V 6950 3050 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x06_Pitch2.54mm" H 6850 3050 50  0001 C CNN
+F 3 "" H 6850 3050 50  0000 C CNN
+	1    6850 3050
+	-1   0    0    1   
+$EndComp
+Text Label 7650 2900 0    60   ~ 0
+PA6
+Text Label 7650 2800 0    60   ~ 0
+PA7
+Text Label 7100 2800 0    60   ~ 0
+IMU_GRDY
+Text Label 7100 2900 0    60   ~ 0
+IMU_GINT
+Text Label 5800 1900 0    60   ~ 0
+POWER
+$Comp
+L GND #PWR018
+U 1 1 587BE237
+P 7650 2400
+F 0 "#PWR018" H 7650 2150 50  0001 C CNN
+F 1 "GND" H 7650 2250 50  0000 C CNN
+F 2 "" H 7650 2400 50  0000 C CNN
+F 3 "" H 7650 2400 50  0000 C CNN
+	1    7650 2400
+	0    -1   -1   0   
+$EndComp
+Text Notes 6350 1650 0    60   ~ 0
+3V3 Regul tsr1-2433
+Text Label 7600 1900 0    60   ~ 0
+E3V
+$Comp
+L LM7805CT U2
+U 1 1 587BE24B
+P 6700 1950
+F 0 "U2" H 6500 2150 50  0000 C CNN
+F 1 "LM7805CT" H 6700 2150 50  0000 L CNN
+F 2 "Converters_DCDC_ACDC:DCDC-Conv_TRACO_TSR-1" H 6700 2050 50  0000 C CIN
+F 3 "" H 6700 1950 50  0000 C CNN
+	1    6700 1950
+	1    0    0    -1  
+$EndComp
+Text Label 2900 7200 0    60   ~ 0
+E3V
+NoConn ~ 9000 1450
+NoConn ~ 9000 1550
+Text Notes 2950 700  0    60   ~ 0
+USART 3 croisé
+Text Label 1750 3200 0    60   ~ 0
+E3V
+$Comp
+L C C10
+U 1 1 587BFDB6
+P 3700 3700
+F 0 "C10" H 3725 3800 50  0000 L CNN
+F 1 "100nF" H 3725 3600 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 3738 3550 50  0001 C CNN
+F 3 "" H 3700 3700 50  0000 C CNN
+	1    3700 3700
+	1    0    0    -1  
+$EndComp
+$Comp
+L R R7
+U 1 1 587CAB7C
+P 4350 5200
+F 0 "R7" V 4430 5200 50  0000 C CNN
+F 1 "100" V 4350 5200 50  0000 C CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 4280 5200 50  0001 C CNN
+F 3 "" H 4350 5200 50  0000 C CNN
+	1    4350 5200
+	1    0    0    -1  
+$EndComp
+$Comp
+L C C11
+U 1 1 587CAD6E
+P 4350 5500
+F 0 "C11" H 4375 5600 50  0000 L CNN
+F 1 "1uF" H 4375 5400 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 4388 5350 50  0001 C CNN
+F 3 "" H 4350 5500 50  0000 C CNN
+	1    4350 5500
+	1    0    0    -1  
+$EndComp
+NoConn ~ 2700 900 
+NoConn ~ 10700 2150
+Text Notes 3450 3400 0    60   ~ 0
+SPARE 5V
+Text Notes 8900 5800 0    60   ~ 0
+SPI\n
+Text Label 9350 6000 0    60   ~ 0
+MISO
+Text Label 9350 6100 0    60   ~ 0
+SCK
+Text Label 9350 6200 0    60   ~ 0
+SPI_SS_1
+Text Label 10450 6100 0    60   ~ 0
+MOSI
+$Comp
+L GND #PWR019
+U 1 1 587CF665
+P 10250 6200
+F 0 "#PWR019" H 10250 5950 50  0001 C CNN
+F 1 "GND" H 10250 6050 50  0000 C CNN
+F 2 "" H 10250 6200 50  0000 C CNN
+F 3 "" H 10250 6200 50  0000 C CNN
+	1    10250 6200
+	0    -1   -1   0   
+$EndComp
+Text Label 8950 6100 0    60   ~ 0
+PD3
+Text Label 10950 6100 0    60   ~ 0
+PC3
+Text Label 8950 6000 0    60   ~ 0
+PC2
+Text Label 3400 1300 0    60   ~ 0
+PC12
+Text Label 2700 1300 0    60   ~ 0
+IT_RASPBERRY
+$Comp
+L CONN_02X04 P5
+U 1 1 587DB796
+P 10000 6150
+F 0 "P5" H 10000 6400 50  0000 C CNN
+F 1 "CONN_02X04" H 10000 5900 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_2x04_Pitch2.54mm" H 10000 4950 50  0001 C CNN
+F 3 "" H 10000 4950 50  0000 C CNN
+	1    10000 6150
+	1    0    0    -1  
+$EndComp
+Text Label 9350 6300 0    60   ~ 0
+SPI_SS_2
+Text Label 10450 6300 0    60   ~ 0
+SPI_SS_3
+Text Label 8950 6200 0    60   ~ 0
+PF2
+Text Label 8950 6300 0    60   ~ 0
+PF8
+Text Label 10950 6300 0    60   ~ 0
+PF9
+NoConn ~ 10200 3450
+NoConn ~ 10700 3450
+NoConn ~ 9000 850 
+NoConn ~ 8500 2650
+NoConn ~ 8500 3450
+NoConn ~ 10700 3850
+NoConn ~ 3500 7300
+NoConn ~ 900  6950
+NoConn ~ 900  7450
+NoConn ~ 900  7050
+NoConn ~ 900  6550
+NoConn ~ 10700 1250
+NoConn ~ 10700 1350
+NoConn ~ 10700 1550
+NoConn ~ 9000 2450
+NoConn ~ 9000 4050
+NoConn ~ 10700 1150
+Text Label 8250 3750 2    60   ~ 0
+PE1
+$Comp
+L CONN_01X02 P6
+U 1 1 58823ADC
+P 5100 7050
+F 0 "P6" H 5100 7200 50  0000 C CNN
+F 1 "CONN_01X02" V 5200 7050 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm" H 5100 7050 50  0001 C CNN
+F 3 "" H 5100 7050 50  0000 C CNN
+	1    5100 7050
+	1    0    0    -1  
+$EndComp
+$Comp
+L GND #PWR020
+U 1 1 58823CF0
+P 4800 7100
+F 0 "#PWR020" H 4800 6850 50  0001 C CNN
+F 1 "GND" H 4800 6950 50  0000 C CNN
+F 2 "" H 4800 7100 50  0000 C CNN
+F 3 "" H 4800 7100 50  0000 C CNN
+	1    4800 7100
+	0    1    1    0   
+$EndComp
+Text Label 1550 6450 0    60   ~ 0
+E3V
+$Comp
+L CONN_01X02 P7
+U 1 1 58885301
+P 2450 3550
+F 0 "P7" H 2450 3700 50  0000 C CNN
+F 1 "CONN_01X02" V 2550 3550 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm" H 2450 3550 50  0001 C CNN
+F 3 "" H 2450 3550 50  0000 C CNN
+	1    2450 3550
+	-1   0    0    1   
+$EndComp
+$Comp
+L GND #PWR021
+U 1 1 58885307
+P 3000 3800
+F 0 "#PWR021" H 3000 3550 50  0001 C CNN
+F 1 "GND" H 3000 3650 50  0000 C CNN
+F 2 "" H 3000 3800 50  0000 C CNN
+F 3 "" H 3000 3800 50  0000 C CNN
+	1    3000 3800
+	0    -1   -1   0   
+$EndComp
+$Comp
+L C C3
+U 1 1 58885316
+P 2750 3650
+F 0 "C3" H 2775 3750 50  0000 L CNN
+F 1 "100nF" H 2775 3550 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 2788 3500 50  0001 C CNN
+F 3 "" H 2750 3650 50  0000 C CNN
+	1    2750 3650
+	1    0    0    -1  
+$EndComp
+Text Notes 2500 3400 0    60   ~ 0
+SPARE 3V3
+Text Label 3050 3500 0    60   ~ 0
+E3V
+Text Label 10300 6000 0    60   ~ 0
+E3V
+Text Label 2550 1800 0    60   ~ 0
+E5V
+Text Label 2550 2150 0    60   ~ 0
+E5V
+Text Label 2550 2500 0    60   ~ 0
+E5V
+Text Label 10250 7450 0    60   ~ 0
+E5V
+NoConn ~ 2700 1000
+Text Notes 7400 6000 0    60   ~ 0
+GPS
+Text Label 7800 6600 0    60   ~ 0
+PE8
+Text Label 7800 6500 0    60   ~ 0
+PE7
+$Comp
+L GND #PWR022
+U 1 1 588EF503
+P 6100 6150
+F 0 "#PWR022" H 6100 5900 50  0001 C CNN
+F 1 "GND" H 6100 6000 50  0000 C CNN
+F 2 "" H 6100 6150 50  0000 C CNN
+F 3 "" H 6100 6150 50  0000 C CNN
+	1    6100 6150
+	0    1    1    0   
+$EndComp
+$Comp
+L C C2
+U 1 1 588EF804
+P 6750 6450
+F 0 "C2" H 6775 6550 50  0000 L CNN
+F 1 "100nF" H 6775 6350 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 6788 6300 50  0001 C CNN
+F 3 "" H 6750 6450 50  0000 C CNN
+	1    6750 6450
+	1    0    0    -1  
+$EndComp
+Text Notes 8050 6600 0    60   ~ 0
+UART7_TX
+Text Notes 8050 6500 0    60   ~ 0
+UART7_RX
+Text Notes 8050 6200 0    60   ~ 0
+EN
+Text Notes 8050 6300 0    60   ~ 0
+VBAT
+Text Notes 8050 6400 0    60   ~ 0
+FIX
+Text Notes 8050 6800 0    60   ~ 0
+VIN
+Text Notes 8050 6900 0    60   ~ 0
+GPS_1PPS
+Text Label 7800 6900 0    60   ~ 0
+PD11
+Text Label 7750 6200 0    60   ~ 0
+PD12
+NoConn ~ 7600 6300
+$Comp
+L C C8
+U 1 1 588FA564
+P 7050 6450
+F 0 "C8" H 7075 6550 50  0000 L CNN
+F 1 "4.7uF" H 7075 6350 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 7088 6300 50  0001 C CNN
+F 3 "" H 7050 6450 50  0000 C CNN
+	1    7050 6450
+	1    0    0    -1  
+$EndComp
+NoConn ~ 7600 6100
+$Comp
+L +5V #PWR023
+U 1 1 588FB759
+P 6100 6850
+F 0 "#PWR023" H 6100 6700 50  0001 C CNN
+F 1 "+5V" H 6100 6990 50  0000 C CNN
+F 2 "" H 6100 6850 50  0000 C CNN
+F 3 "" H 6100 6850 50  0000 C CNN
+	1    6100 6850
+	0    -1   -1   0   
+$EndComp
+$Comp
+L R R8
+U 1 1 589001D8
+P 4050 4650
+F 0 "R8" V 4130 4650 50  0000 C CNN
+F 1 "10k" V 4050 4650 50  0000 C CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 3980 4650 50  0001 C CNN
+F 3 "" H 4050 4650 50  0000 C CNN
+	1    4050 4650
+	1    0    0    -1  
+$EndComp
+$Comp
+L R R9
+U 1 1 589001DE
+P 4050 5200
+F 0 "R9" V 4130 5200 50  0000 C CNN
+F 1 "100" V 4050 5200 50  0000 C CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 3980 5200 50  0001 C CNN
+F 3 "" H 4050 5200 50  0000 C CNN
+	1    4050 5200
+	1    0    0    -1  
+$EndComp
+$Comp
+L C C12
+U 1 1 589001E4
+P 4050 5500
+F 0 "C12" H 4075 5600 50  0000 L CNN
+F 1 "1uF" H 4075 5400 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 4088 5350 50  0001 C CNN
+F 3 "" H 4050 5500 50  0000 C CNN
+	1    4050 5500
+	1    0    0    -1  
+$EndComp
+Text Label 4650 4500 0    60   ~ 0
+E3V
+Text Label 4650 4850 0    60   ~ 0
+PG0
+$Comp
+L CONN_01X03 P9
+U 1 1 589039AE
+P 9750 4750
+F 0 "P9" H 9750 4950 50  0000 C CNN
+F 1 "CONN_01X03" V 9850 4750 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm" H 9750 4750 50  0001 C CNN
+F 3 "" H 9750 4750 50  0000 C CNN
+	1    9750 4750
+	1    0    0    -1  
+$EndComp
+Text Label 8950 4750 0    60   ~ 0
+E5V
+$Comp
+L GND #PWR024
+U 1 1 589045E6
+P 9150 4850
+F 0 "#PWR024" H 9150 4600 50  0001 C CNN
+F 1 "GND" H 9150 4700 50  0000 C CNN
+F 2 "" H 9150 4850 50  0000 C CNN
+F 3 "" H 9150 4850 50  0000 C CNN
+	1    9150 4850
+	0    1    1    0   
+$EndComp
+Text Label 8950 4650 0    60   ~ 0
+PE9
+Text Notes 8950 4500 0    60   ~ 0
+CAPTEUR_PING_1
+$Comp
+L CONN_01X03 P10
+U 1 1 589059CF
+P 9750 5350
+F 0 "P10" H 9750 5550 50  0000 C CNN
+F 1 "CONN_01X03" V 9850 5350 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm" H 9750 5350 50  0001 C CNN
+F 3 "" H 9750 5350 50  0000 C CNN
+	1    9750 5350
+	1    0    0    -1  
+$EndComp
+Text Label 8950 5350 0    60   ~ 0
+E5V
+$Comp
+L GND #PWR025
+U 1 1 589059D6
+P 9150 5450
+F 0 "#PWR025" H 9150 5200 50  0001 C CNN
+F 1 "GND" H 9150 5300 50  0000 C CNN
+F 2 "" H 9150 5450 50  0000 C CNN
+F 3 "" H 9150 5450 50  0000 C CNN
+	1    9150 5450
+	0    1    1    0   
+$EndComp
+Text Label 8950 5250 0    60   ~ 0
+PE10
+Text Notes 8950 5100 0    60   ~ 0
+CAPTEUR_PING_2
+$Comp
+L CONN_01X03 P11
+U 1 1 58905BB5
+P 10900 4750
+F 0 "P11" H 10900 4950 50  0000 C CNN
+F 1 "CONN_01X03" V 11000 4750 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm" H 10900 4750 50  0001 C CNN
+F 3 "" H 10900 4750 50  0000 C CNN
+	1    10900 4750
+	1    0    0    -1  
+$EndComp
+Text Label 10100 4750 0    60   ~ 0
+E5V
+$Comp
+L GND #PWR026
+U 1 1 58905BBC
+P 10300 4850
+F 0 "#PWR026" H 10300 4600 50  0001 C CNN
+F 1 "GND" H 10300 4700 50  0000 C CNN
+F 2 "" H 10300 4850 50  0000 C CNN
+F 3 "" H 10300 4850 50  0000 C CNN
+	1    10300 4850
+	0    1    1    0   
+$EndComp
+Text Label 10100 4650 0    60   ~ 0
+PE14
+Text Notes 10100 4500 0    60   ~ 0
+CAPTEUR_PING_3
+$Comp
+L CONN_01X03 P12
+U 1 1 58905BCE
+P 10900 5350
+F 0 "P12" H 10900 5550 50  0000 C CNN
+F 1 "CONN_01X03" V 11000 5350 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm" H 10900 5350 50  0001 C CNN
+F 3 "" H 10900 5350 50  0000 C CNN
+	1    10900 5350
+	1    0    0    -1  
+$EndComp
+Text Label 10100 5350 0    60   ~ 0
+E5V
+$Comp
+L GND #PWR027
+U 1 1 58905BD5
+P 10300 5450
+F 0 "#PWR027" H 10300 5200 50  0001 C CNN
+F 1 "GND" H 10300 5300 50  0000 C CNN
+F 2 "" H 10300 5450 50  0000 C CNN
+F 3 "" H 10300 5450 50  0000 C CNN
+	1    10300 5450
+	0    1    1    0   
+$EndComp
+Text Label 10100 5250 0    60   ~ 0
+PE15
+Text Notes 10100 5100 0    60   ~ 0
+CAPTEUR_PING_4
+$Comp
+L L L1
+U 1 1 58907D2E
+P 6500 6850
+F 0 "L1" V 6450 6850 50  0000 C CNN
+F 1 "10uH" V 6575 6850 50  0000 C CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 6500 6850 50  0001 C CNN
+F 3 "" H 6500 6850 50  0000 C CNN
+	1    6500 6850
+	0    -1   -1   0   
+$EndComp
+$Comp
+L C C13
+U 1 1 589083EE
+P 6250 6450
+F 0 "C13" H 6275 6550 50  0000 L CNN
+F 1 "100nF" H 6275 6350 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 6288 6300 50  0001 C CNN
+F 3 "" H 6250 6450 50  0000 C CNN
+	1    6250 6450
+	1    0    0    -1  
+$EndComp
+$Comp
+L CONN_01X09 P8
+U 1 1 588EEE46
+P 7400 6500
+F 0 "P8" H 7400 7000 50  0000 C CNN
+F 1 "CONN_01X09" V 7500 6500 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x09_Pitch2.54mm" H 7400 6500 50  0001 C CNN
+F 3 "" H 7400 6500 50  0000 C CNN
+	1    7400 6500
+	-1   0    0    1   
+$EndComp
+Text Label 7800 6400 0    60   ~ 0
+PA3
+NoConn ~ 10200 1950
+$Comp
+L LED_Small_ALT D3
+U 1 1 58948A75
+P 3150 2600
+F 0 "D3" H 3100 2725 50  0000 L CNN
+F 1 "LED_Small_ALT" H 2975 2500 50  0000 L CNN
+F 2 "LEDs:LED_0805" V 3150 2600 50  0001 C CNN
+F 3 "" V 3150 2600 50  0000 C CNN
+	1    3150 2600
+	0    -1   -1   0   
+$EndComp
+$Comp
+L LED_Small_ALT D2
+U 1 1 58949811
+P 3150 2250
+F 0 "D2" H 3100 2375 50  0000 L CNN
+F 1 "LED_Small_ALT" H 2950 2100 50  0000 L CNN
+F 2 "LEDs:LED_0805" V 3150 2250 50  0001 C CNN
+F 3 "" V 3150 2250 50  0000 C CNN
+	1    3150 2250
+	0    -1   -1   0   
+$EndComp
+$Comp
+L LED_Small_ALT D1
+U 1 1 58949A03
+P 3150 1900
+F 0 "D1" H 3100 2025 50  0000 L CNN
+F 1 "LED_Small_ALT" H 2950 1650 50  0000 L CNN
+F 2 "LEDs:LED_0805" V 3150 1900 50  0001 C CNN
+F 3 "" V 3150 1900 50  0000 C CNN
+	1    3150 1900
+	0    -1   -1   0   
+$EndComp
+$Comp
+L LD3985M33R U3
+U 1 1 589475E5
+P 6200 3450
+F 0 "U3" H 5950 3650 50  0000 C CNN
+F 1 "LD3985M33R" H 6400 3650 50  0000 C CNN
+F 2 "TO_SOT_Packages_SMD:SOT-23-5_HandSoldering" H 6200 3550 50  0000 C CIN
+F 3 "" H 6200 3450 50  0000 C CNN
+	1    6200 3450
+	1    0    0    -1  
+$EndComp
+$Comp
+L C C14
+U 1 1 589482BE
+P 5100 3700
+F 0 "C14" H 5125 3800 50  0000 L CNN
+F 1 "100nF" H 5125 3600 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 5138 3550 50  0001 C CNN
+F 3 "" H 5100 3700 50  0000 C CNN
+	1    5100 3700
+	1    0    0    -1  
+$EndComp
+$Comp
+L C C15
+U 1 1 589482C4
+P 5400 3700
+F 0 "C15" H 5425 3800 50  0000 L CNN
+F 1 "2.2uF" H 5425 3600 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 5438 3550 50  0001 C CNN
+F 3 "" H 5400 3700 50  0000 C CNN
+	1    5400 3700
+	1    0    0    -1  
+$EndComp
+$Comp
+L +5V #PWR028
+U 1 1 589482D2
+P 4450 3550
+F 0 "#PWR028" H 4450 3400 50  0001 C CNN
+F 1 "+5V" H 4450 3690 50  0000 C CNN
+F 2 "" H 4450 3550 50  0000 C CNN
+F 3 "" H 4450 3550 50  0000 C CNN
+	1    4450 3550
+	0    -1   -1   0   
+$EndComp
+$Comp
+L L L2
+U 1 1 589482DB
+P 4850 3550
+F 0 "L2" V 4800 3550 50  0000 C CNN
+F 1 "10uH" V 4925 3550 50  0000 C CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 4850 3550 50  0001 C CNN
+F 3 "" H 4850 3550 50  0000 C CNN
+	1    4850 3550
+	0    -1   -1   0   
+$EndComp
+$Comp
+L C C7
+U 1 1 589482E1
+P 4600 3700
+F 0 "C7" H 4625 3800 50  0000 L CNN
+F 1 "100nF" H 4625 3600 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 4638 3550 50  0001 C CNN
+F 3 "" H 4600 3700 50  0000 C CNN
+	1    4600 3700
+	1    0    0    -1  
+$EndComp
+$Comp
+L C C16
+U 1 1 58949253
+P 6750 3700
+F 0 "C16" H 6775 3800 50  0000 L CNN
+F 1 "100nF" H 6775 3600 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 6788 3550 50  0001 C CNN
+F 3 "" H 6750 3700 50  0000 C CNN
+	1    6750 3700
+	1    0    0    -1  
+$EndComp
+$Comp
+L GND #PWR029
+U 1 1 58949326
+P 5850 3850
+F 0 "#PWR029" H 5850 3600 50  0001 C CNN
+F 1 "GND" H 5850 3700 50  0000 C CNN
+F 2 "" H 5850 3850 50  0000 C CNN
+F 3 "" H 5850 3850 50  0000 C CNN
+	1    5850 3850
+	1    0    0    -1  
+$EndComp
+$Comp
+L C C17
+U 1 1 58949865
+P 7100 3700
+F 0 "C17" H 7125 3800 50  0000 L CNN
+F 1 "2.2uF" H 7125 3600 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 7138 3550 50  0001 C CNN
+F 3 "" H 7100 3700 50  0000 C CNN
+	1    7100 3700
+	1    0    0    -1  
+$EndComp
+$Comp
+L CP1_Small C20
+U 1 1 5894C554
+P 7300 2200
+F 0 "C20" H 7310 2270 50  0000 L CNN
+F 1 "CP1_Small" H 7310 2120 50  0000 L CNN
+F 2 "Capacitors_SMD:CP_Elec_6.3x7.7" H 7300 2200 50  0001 C CNN
+F 3 "" H 7300 2200 50  0000 C CNN
+	1    7300 2200
+	1    0    0    -1  
+$EndComp
+$Comp
+L CP1_Small C19
+U 1 1 5894C6FC
+P 7250 1200
+F 0 "C19" H 7260 1270 50  0000 L CNN
+F 1 "CP1_Small" H 7260 1120 50  0000 L CNN
+F 2 "Capacitors_SMD:CP_Elec_6.3x7.7" H 7250 1200 50  0001 C CNN
+F 3 "" H 7250 1200 50  0000 C CNN
+	1    7250 1200
+	1    0    0    -1  
+$EndComp
+$Comp
+L CP1_Small C18
+U 1 1 5894C7D7
+P 6200 2200
+F 0 "C18" H 6210 2270 50  0000 L CNN
+F 1 "CP1_Small" H 6210 2120 50  0000 L CNN
+F 2 "Capacitors_SMD:CP_Elec_6.3x7.7" H 6200 2200 50  0001 C CNN
+F 3 "" H 6200 2200 50  0000 C CNN
+	1    6200 2200
+	1    0    0    -1  
+$EndComp
+$Comp
+L CONN_01X03 P13
+U 1 1 5896EA85
+P 5150 2900
+F 0 "P13" H 5150 3100 50  0000 C CNN
+F 1 "CONN_01X03" V 5250 2900 50  0000 C CNN
+F 2 "Connectors_Molex:Molex_KK-6410-03_03x2.54mm_Straight" H 5150 2900 50  0001 C CNN
+F 3 "" H 5150 2900 50  0000 C CNN
+	1    5150 2900
+	0    -1   -1   0   
+$EndComp
+$Comp
+L GND #PWR030
+U 1 1 5896EB95
+P 5050 3200
+F 0 "#PWR030" H 5050 2950 50  0001 C CNN
+F 1 "GND" H 5050 3050 50  0000 C CNN
+F 2 "" H 5050 3200 50  0000 C CNN
+F 3 "" H 5050 3200 50  0000 C CNN
+	1    5050 3200
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2800 2000 3600 2000
+Wire Wire Line
+	3050 1800 3700 1800
+Wire Wire Line
+	900  3500 1800 3500
+Wire Wire Line
+	900  3400 1800 3400
+Wire Wire Line
+	850  2500 1650 2500
+Wire Wire Line
+	950  2200 1650 2200
+Wire Wire Line
+	950  2200 950  2050
+Wire Wire Line
+	1050 2050 2000 2050
+Wire Wire Line
+	1050 1000 2000 1000
+Wire Wire Line
+	2550 1800 2750 1800
+Wire Wire Line
+	3050 2150 3500 2150
+Wire Wire Line
+	2550 2150 2750 2150
+Wire Wire Line
+	3050 2500 3300 2500
+Wire Wire Line
+	2550 2500 2750 2500
+Wire Wire Line
+	2800 2350 3400 2350
+Wire Wire Line
+	3400 2350 3400 2700
+Wire Wire Line
+	3500 2150 3500 2700
+Wire Wire Line
+	3600 2000 3600 2700
+Wire Wire Line
+	3700 1800 3700 2700
+Wire Wire Line
+	1300 6250 900  6250
+Wire Wire Line
+	900  6350 1550 6350
+Wire Wire Line
+	900  6450 1550 6450
+Wire Wire Line
+	900  6550 1550 6550
+Wire Wire Line
+	900  6650 2150 6650
+Wire Wire Line
+	900  6750 2150 6750
+Wire Wire Line
+	900  6850 2150 6850
+Wire Wire Line
+	900  6950 1550 6950
+Wire Wire Line
+	900  7050 1550 7050
+Wire Wire Line
+	900  7150 2150 7150
+Wire Wire Line
+	900  7250 2150 7250
+Wire Wire Line
+	900  7350 2150 7350
+Wire Wire Line
+	900  7450 1550 7450
+Wire Wire Line
+	9500 6750 10650 6750
+Wire Wire Line
+	9500 6850 10650 6850
+Wire Wire Line
+	9500 6950 10650 6950
+Wire Wire Line
+	9500 7050 10650 7050
+Wire Wire Line
+	7050 3000 7650 3000
+Wire Wire Line
+	7050 3100 7650 3100
+Wire Wire Line
+	4600 6500 4300 6500
+Wire Wire Line
+	4600 6600 4300 6600
+Wire Wire Line
+	4500 7400 4300 7400
+Wire Wire Line
+	2900 7200 3500 7200
+Wire Wire Line
+	5800 900  6300 900 
+Wire Wire Line
+	3500 7600 3500 7400
+Wire Wire Line
+	3050 7600 3500 7600
+Wire Wire Line
+	850  2500 850  2050
+Wire Wire Line
+	850  1400 1650 1400
+Wire Wire Line
+	950  1100 1650 1100
+Wire Wire Line
+	950  1100 950  1000
+Wire Wire Line
+	850  1400 850  1000
+Connection ~ 1300 1400
+Connection ~ 1300 1100
+Wire Wire Line
+	9500 7150 10200 7150
+Wire Wire Line
+	9550 7450 10250 7450
+Connection ~ 9750 7450
+Connection ~ 9750 7150
+Wire Wire Line
+	9550 7450 9550 7250
+Wire Wire Line
+	9550 7250 9500 7250
+Wire Wire Line
+	900  3200 1750 3200
+Connection ~ 1200 3200
+Connection ~ 1200 2900
+Connection ~ 7650 1400
+Wire Wire Line
+	7100 900  7600 900 
+Wire Wire Line
+	4500 1150 4950 1150
+Wire Wire Line
+	6700 1200 6700 1400
+Wire Wire Line
+	6700 1400 7650 1400
+Connection ~ 7500 900 
+Wire Wire Line
+	2700 1200 3400 1200
+Wire Wire Line
+	2700 1100 3400 1100
+Wire Wire Line
+	4950 1450 4950 1550
+Wire Wire Line
+	4950 1500 5750 1500
+Connection ~ 4950 1500
+Wire Wire Line
+	4950 1850 4950 1900
+Wire Wire Line
+	5450 1850 5450 1900
+Wire Wire Line
+	5450 1900 4950 1900
+Connection ~ 5450 1500
+Connection ~ 4950 1900
+Wire Wire Line
+	5450 1550 5450 1500
+Wire Wire Line
+	900  3100 900  2900
+Wire Wire Line
+	900  2900 1750 2900
+Wire Wire Line
+	8500 750  8250 750 
+Wire Wire Line
+	8500 1650 8200 1650
+Wire Wire Line
+	8500 2850 8250 2850
+Wire Wire Line
+	8500 3150 8250 3150
+Wire Wire Line
+	8250 3850 8500 3850
+Wire Wire Line
+	9000 750  9250 750 
+Wire Wire Line
+	9250 1050 9000 1050
+Wire Wire Line
+	9250 950  9000 950 
+Wire Wire Line
+	9000 1650 9250 1650
+Wire Wire Line
+	9000 1750 9250 1750
+Wire Wire Line
+	9000 2050 9250 2050
+Wire Wire Line
+	9000 2150 9250 2150
+Wire Wire Line
+	9000 3650 9250 3650
+Wire Wire Line
+	9900 850  10200 850 
+Wire Wire Line
+	9900 950  10200 950 
+Wire Wire Line
+	9900 1250 10200 1250
+Wire Wire Line
+	9900 1150 10200 1150
+Wire Wire Line
+	9900 2050 10200 2050
+Wire Wire Line
+	9900 2250 10200 2250
+Wire Wire Line
+	9900 2650 10200 2650
+Wire Wire Line
+	9900 3750 10200 3750
+Wire Wire Line
+	9900 3850 10200 3850
+Wire Wire Line
+	10700 1050 10950 1050
+Wire Wire Line
+	10700 1650 10950 1650
+Wire Wire Line
+	10700 3350 10950 3350
+Connection ~ 4350 4950
+Wire Wire Line
+	3600 3850 3600 3650
+Wire Wire Line
+	3600 3550 3950 3550
+Wire Wire Line
+	9900 1550 10200 1550
+Wire Wire Line
+	7650 2800 7050 2800
+Wire Wire Line
+	7650 2900 7050 2900
+Wire Wire Line
+	5800 1900 6300 1900
+Wire Wire Line
+	7100 1900 7600 1900
+Wire Wire Line
+	6700 2200 6700 2400
+Wire Wire Line
+	6200 2400 7650 2400
+Wire Wire Line
+	3600 3850 3950 3850
+Connection ~ 3700 3550
+Connection ~ 3700 3850
+Wire Wire Line
+	2800 5650 4450 5650
+Connection ~ 4350 5650
+Wire Wire Line
+	2800 2700 3200 2700
+Wire Wire Line
+	8950 6100 9750 6100
+Wire Wire Line
+	8950 6000 9750 6000
+Wire Wire Line
+	8950 6200 9750 6200
+Wire Wire Line
+	10250 6100 10950 6100
+Wire Wire Line
+	8250 2450 8500 2450
+Wire Wire Line
+	3400 1300 2700 1300
+Wire Wire Line
+	8950 6300 9750 6300
+Wire Wire Line
+	10250 6300 10950 6300
+Wire Wire Line
+	9250 3850 9000 3850
+Wire Wire Line
+	9000 3950 9250 3950
+Wire Wire Line
+	9000 3250 9250 3250
+Wire Wire Line
+	9000 3350 9250 3350
+Wire Wire Line
+	9000 3450 9250 3450
+Wire Wire Line
+	10200 1750 9900 1750
+Wire Wire Line
+	10200 1850 9900 1850
+Wire Wire Line
+	9900 750  10200 750 
+Wire Wire Line
+	8500 2750 8250 2750
+Wire Wire Line
+	10700 850  10950 850 
+Wire Wire Line
+	10700 750  10950 750 
+Wire Wire Line
+	9250 2550 9000 2550
+Wire Wire Line
+	9900 1350 10200 1350
+Wire Wire Line
+	9900 1450 10200 1450
+Wire Wire Line
+	3200 7300 3200 7200
+Connection ~ 3200 7200
+Connection ~ 3200 7600
+Wire Wire Line
+	8250 2550 8500 2550
+Wire Wire Line
+	8300 3950 8500 3950
+Wire Wire Line
+	10950 1450 10700 1450
+Wire Wire Line
+	8250 3750 8500 3750
+Wire Wire Line
+	4300 7000 4900 7000
+Wire Wire Line
+	4800 7100 4900 7100
+Wire Wire Line
+	2650 3800 2650 3600
+Wire Wire Line
+	2650 3500 3050 3500
+Wire Wire Line
+	2650 3800 3000 3800
+Connection ~ 2750 3500
+Connection ~ 2750 3800
+Wire Wire Line
+	10300 6000 10250 6000
+Wire Wire Line
+	2800 800  2700 800 
+Wire Wire Line
+	10700 2650 10950 2650
+Wire Wire Line
+	10700 2850 10950 2850
+Wire Wire Line
+	7800 6500 7600 6500
+Wire Wire Line
+	7600 6600 7800 6600
+Connection ~ 6750 6150
+Wire Wire Line
+	6750 6850 6750 6600
+Connection ~ 6750 6850
+Wire Wire Line
+	6750 6150 6750 6300
+Wire Wire Line
+	9900 2950 10200 2950
+Wire Wire Line
+	7800 6900 7600 6900
+Wire Wire Line
+	7750 6200 7600 6200
+Wire Wire Line
+	9900 2850 10200 2850
+Wire Wire Line
+	7050 6850 7050 6600
+Wire Wire Line
+	7050 6150 7050 6300
+Wire Wire Line
+	6100 6850 6350 6850
+Wire Wire Line
+	6100 6150 7250 6150
+Wire Notes Line
+	7900 2550 7900 500 
+Wire Notes Line
+	2800 6150 2800 7750
+Wire Notes Line
+	2800 7750 5400 7750
+Wire Notes Line
+	5400 7750 5400 6150
+Wire Notes Line
+	5400 6150 2800 6150
+Wire Notes Line
+	8800 6450 11150 6450
+Wire Notes Line
+	5750 7100 8600 7100
+Wire Notes Line
+	8600 7100 8600 5900
+Wire Notes Line
+	8600 5900 5750 5900
+Wire Notes Line
+	550  2700 550  3900
+Wire Notes Line
+	2300 550  2300 1450
+Wire Notes Line
+	550  6000 550  7700
+Wire Notes Line
+	550  7700 2450 7700
+Wire Notes Line
+	2450 7700 2450 6000
+Wire Notes Line
+	2450 6000 550  6000
+Wire Notes Line
+	550  500  550  2650
+Wire Notes Line
+	550  2650 2200 2650
+Wire Notes Line
+	2200 2650 2200 500 
+Wire Notes Line
+	2200 500  550  500 
+Wire Notes Line
+	8000 550  8000 4300
+Wire Notes Line
+	8000 4300 11150 4300
+Wire Notes Line
+	11150 4300 11150 550 
+Wire Notes Line
+	11150 550  8000 550 
+Wire Wire Line
+	2600 4850 4650 4850
+Connection ~ 4050 4850
+Connection ~ 4050 5650
+Wire Wire Line
+	4050 4500 4650 4500
+Connection ~ 4350 4500
+Wire Wire Line
+	4050 4800 4050 5050
+Wire Wire Line
+	4350 4800 4350 5050
+Wire Wire Line
+	8500 3650 8250 3650
+Wire Wire Line
+	9550 4850 9150 4850
+Wire Wire Line
+	9550 4750 8950 4750
+Wire Wire Line
+	8950 4650 9550 4650
+Wire Wire Line
+	9550 5450 9150 5450
+Wire Wire Line
+	9550 5350 8950 5350
+Wire Wire Line
+	8950 5250 9550 5250
+Wire Wire Line
+	10700 4850 10300 4850
+Wire Wire Line
+	10700 4750 10100 4750
+Wire Wire Line
+	10100 4650 10700 4650
+Wire Wire Line
+	10700 5450 10300 5450
+Wire Wire Line
+	10700 5350 10100 5350
+Wire Wire Line
+	10100 5250 10700 5250
+Wire Notes Line
+	8850 4400 8850 5600
+Wire Notes Line
+	8850 5600 11100 5600
+Wire Notes Line
+	11100 5600 11100 4400
+Wire Notes Line
+	11100 4400 8850 4400
+Wire Wire Line
+	9900 3250 10200 3250
+Wire Wire Line
+	9900 3350 10200 3350
+Wire Wire Line
+	10950 3250 10700 3250
+Wire Wire Line
+	9900 3050 10200 3050
+Wire Wire Line
+	6250 6850 6250 6600
+Wire Wire Line
+	6250 6150 6250 6300
+Connection ~ 6250 6850
+Connection ~ 6250 6150
+Wire Wire Line
+	7250 6150 7250 6750
+Wire Wire Line
+	10200 2550 9900 2550
+Wire Wire Line
+	7800 6400 7600 6400
+Wire Wire Line
+	2700 4950 4650 4950
+Wire Wire Line
+	9250 2650 9000 2650
+Wire Notes Line
+	4150 3950 4150 3300
+Wire Notes Line
+	4150 3300 2300 3300
+Wire Notes Line
+	2300 3300 2300 3950
+Wire Notes Line
+	2300 3950 4150 3950
+Wire Notes Line
+	7900 500  4200 500 
+Wire Notes Line
+	4200 2550 7900 2550
+Wire Notes Line
+	4200 500  4200 2550
+Wire Notes Line
+	2300 550  3650 550 
+Wire Notes Line
+	3650 550  3650 1450
+Wire Notes Line
+	3650 1450 2300 1450
+Wire Notes Line
+	550  2700 2150 2700
+Wire Notes Line
+	2150 2700 2150 3900
+Wire Notes Line
+	2150 3900 550  3900
+Wire Wire Line
+	3300 2500 3300 2700
+Connection ~ 3150 2700
+Connection ~ 3150 2500
+Connection ~ 3150 2350
+Connection ~ 3150 2150
+Connection ~ 3150 2000
+Connection ~ 3150 1800
+Wire Notes Line
+	3850 3250 2300 3250
+Wire Notes Line
+	2300 3250 2300 1500
+Wire Notes Line
+	2300 1500 3850 1500
+Wire Notes Line
+	3850 1500 3850 3250
+Connection ~ 5100 3550
+Wire Wire Line
+	4450 3550 4700 3550
+Wire Wire Line
+	5000 3550 5750 3550
+Connection ~ 4600 3550
+Wire Wire Line
+	5750 3550 5750 3400
+Connection ~ 5400 3550
+Wire Wire Line
+	4600 3850 7400 3850
+Wire Wire Line
+	6750 3550 6650 3550
+Connection ~ 6750 3850
+Wire Wire Line
+	7100 3300 7100 3550
+Wire Wire Line
+	6650 3400 7100 3400
+Connection ~ 7100 3400
+Wire Wire Line
+	6200 3850 6200 3750
+Connection ~ 6200 3850
+Connection ~ 5850 3850
+Connection ~ 5400 3850
+Connection ~ 5100 3850
+Connection ~ 5750 3550
+Wire Wire Line
+	7100 3300 7050 3300
+Wire Wire Line
+	7050 3200 7400 3200
+Wire Wire Line
+	7400 3200 7400 3850
+Connection ~ 7100 3850
+Connection ~ 7050 6150
+Wire Notes Line
+	5750 5900 5750 7100
+Connection ~ 7050 6850
+Wire Wire Line
+	6650 6850 7700 6850
+Wire Wire Line
+	7700 6850 7700 6800
+Wire Wire Line
+	7700 6800 7600 6800
+Wire Wire Line
+	7250 6750 7700 6750
+Wire Wire Line
+	7700 6750 7700 6700
+Wire Wire Line
+	7700 6700 7600 6700
+Wire Notes Line
+	7900 2700 7900 4050
+Wire Notes Line
+	7900 4050 4200 4050
+Wire Notes Line
+	4200 4050 4200 2700
+Wire Notes Line
+	4200 2700 7900 2700
+Connection ~ 7300 2400
+Connection ~ 7250 1400
+Wire Wire Line
+	7300 2100 7300 1900
+Connection ~ 7300 1900
+Wire Wire Line
+	7250 1100 7250 900 
+Connection ~ 7250 900 
+Wire Wire Line
+	7650 1400 7650 1350
+Wire Notes Line
+	8800 6450 8800 5700
+Wire Notes Line
+	8800 5700 11150 5700
+Wire Notes Line
+	11150 5700 11150 6450
+Wire Wire Line
+	6200 2100 6200 1900
+Connection ~ 6200 1900
+Wire Wire Line
+	6200 2300 6200 2400
+Connection ~ 6700 2400
+Wire Wire Line
+	7300 2300 7300 2400
+Wire Wire Line
+	7250 1300 7250 1400
+Wire Wire Line
+	5050 3200 5050 3100
+Wire Wire Line
+	5250 3100 6700 3100
+Wire Wire Line
+	6700 3100 6700 3400
+Connection ~ 6700 3400
+Text Label 5250 3250 0    60   ~ 0
+PC5
+Wire Wire Line
+	5250 3250 5150 3250
+Wire Wire Line
+	5150 3250 5150 3100
+Wire Wire Line
+	10950 950  10700 950 
+Text Label 600  5350 0    60   ~ 0
+PD0
+Text Label 600  4750 0    60   ~ 0
+PF1
+Text Label 600  5050 0    60   ~ 0
+E5V
+$Comp
+L R R11
+U 1 1 589716CC
+P 1000 5350
+F 0 "R11" V 1080 5350 50  0000 C CNN
+F 1 "100" V 1000 5350 50  0000 C CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 930 5350 50  0001 C CNN
+F 3 "" H 1000 5350 50  0000 C CNN
+	1    1000 5350
+	0    1    -1   0   
+$EndComp
+$Comp
+L MMBT3906 Q2
+U 1 1 58971DFF
+P 1400 5350
+F 0 "Q2" H 1600 5425 50  0000 L CNN
+F 1 "MMBT3906" H 1600 5350 50  0000 L CNN
+F 2 "TO_SOT_Packages_SMD:SOT-23_Handsoldering" H 1600 5275 50  0000 L CIN
+F 3 "" H 1400 5350 50  0000 L CNN
+	1    1400 5350
+	1    0    0    1   
+$EndComp
+Wire Wire Line
+	600  5350 850  5350
+Wire Wire Line
+	1150 5350 1200 5350
+Wire Wire Line
+	600  5050 3000 5050
+$Comp
+L GND #PWR031
+U 1 1 58973042
+P 1500 5600
+F 0 "#PWR031" H 1500 5350 50  0001 C CNN
+F 1 "GND" H 1500 5450 50  0000 C CNN
+F 2 "" H 1500 5600 50  0000 C CNN
+F 3 "" H 1500 5600 50  0000 C CNN
+	1    1500 5600
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1500 5550 1500 5600
+Wire Wire Line
+	1500 5150 2900 5150
+$Comp
+L R R10
+U 1 1 5897384B
+P 1000 4750
+F 0 "R10" V 1080 4750 50  0000 C CNN
+F 1 "100" V 1000 4750 50  0000 C CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 930 4750 50  0001 C CNN
+F 3 "" H 1000 4750 50  0000 C CNN
+	1    1000 4750
+	0    1    -1   0   
+$EndComp
+Wire Wire Line
+	600  4750 850  4750
+Text Notes 600  4400 0    60   ~ 0
+BUZZERS
+$Comp
+L MMBT3906 Q1
+U 1 1 58975641
+P 1400 4750
+F 0 "Q1" H 1600 4825 50  0000 L CNN
+F 1 "MMBT3906" H 1600 4750 50  0000 L CNN
+F 2 "TO_SOT_Packages_SMD:SOT-23_Handsoldering" H 1600 4675 50  0000 L CIN
+F 3 "" H 1400 4750 50  0000 L CNN
+	1    1400 4750
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1500 4950 2500 4950
+$Comp
+L GND #PWR032
+U 1 1 58975BF6
+P 1500 4500
+F 0 "#PWR032" H 1500 4250 50  0001 C CNN
+F 1 "GND" H 1500 4350 50  0000 C CNN
+F 2 "" H 1500 4500 50  0000 C CNN
+F 3 "" H 1500 4500 50  0000 C CNN
+	1    1500 4500
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	1500 4500 1500 4550
+Wire Wire Line
+	1150 4750 1200 4750
+NoConn ~ 9000 4150
+NoConn ~ 10700 3550
+Wire Wire Line
+	9000 3150 9250 3150
+Wire Wire Line
+	9000 3750 9250 3750
+$Comp
+L CONN_01X06 P15
+U 1 1 589A318F
+P 9300 7000
+F 0 "P15" H 9300 7350 50  0000 C CNN
+F 1 "CONN_01X06" V 9400 7000 50  0000 C CNN
+F 2 "Connectors_Molex:Molex_KK-6410-06_06x2.54mm_Straight" H 9300 7000 50  0001 C CNN
+F 3 "" H 9300 7000 50  0000 C CNN
+	1    9300 7000
+	-1   0    0    1   
+$EndComp
+Wire Notes Line
+	9100 6500 9100 7600
+Wire Notes Line
+	9100 7600 10900 7600
+Wire Notes Line
+	10900 7600 10900 6500
+Wire Notes Line
+	10900 6500 9100 6500
+Text Notes 2000 4250 0    60   ~ 0
+FRONT PANEL
+$Comp
+L CONN_01X06 P1
+U 1 1 589ACD70
+P 2750 4400
+F 0 "P1" H 2750 4750 50  0000 C CNN
+F 1 "CONN_01X06" V 2850 4400 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x06_Pitch2.54mm" H 2750 4400 50  0001 C CNN
+F 3 "" H 2750 4400 50  0000 C CNN
+	1    2750 4400
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	2800 4600 2800 5650
+Wire Wire Line
+	2500 4950 2500 4600
+Wire Notes Line
+	550  4150 550  5800
+Wire Notes Line
+	550  5800 4850 5800
+Wire Notes Line
+	4850 5800 4850 4150
+Wire Notes Line
+	4850 4150 550  4150
+Wire Wire Line
+	2600 4850 2600 4600
+Wire Wire Line
+	3000 5050 3000 4600
+Wire Wire Line
+	2900 5150 2900 4600
+Wire Wire Line
+	2700 4950 2700 4600
+Wire Wire Line
+	8250 3250 8500 3250
+Text Label 5800 4700 0    60   ~ 0
+PE5
+Text Label 6900 4700 0    60   ~ 0
+PE6
+$Comp
+L CONN_01X03 P14
+U 1 1 589B7F39
+P 5450 4500
+F 0 "P14" H 5450 4700 50  0000 C CNN
+F 1 "CONN_01X03" V 5550 4500 50  0000 C CNN
+F 2 "Connectors_Molex:Molex_KK-6410-03_03x2.54mm_Straight" H 5450 4500 50  0001 C CNN
+F 3 "" H 5450 4500 50  0000 C CNN
+	1    5450 4500
+	0    -1   -1   0   
+$EndComp
+Text Notes 5100 4300 0    60   ~ 0
+SERVOS
+$Comp
+L GND #PWR033
+U 1 1 589B7F40
+P 5800 5000
+F 0 "#PWR033" H 5800 4750 50  0001 C CNN
+F 1 "GND" H 5800 4850 50  0000 C CNN
+F 2 "" H 5800 5000 50  0000 C CNN
+F 3 "" H 5800 5000 50  0000 C CNN
+	1    5800 5000
+	0    -1   -1   0   
+$EndComp
+$Comp
+L +5V #PWR034
+U 1 1 589B7F46
+P 5800 4850
+F 0 "#PWR034" H 5800 4700 50  0001 C CNN
+F 1 "+5V" H 5800 4990 50  0000 C CNN
+F 2 "" H 5800 4850 50  0000 C CNN
+F 3 "" H 5800 4850 50  0000 C CNN
+	1    5800 4850
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	5350 5000 5800 5000
+Wire Wire Line
+	5450 4850 5800 4850
+Wire Wire Line
+	5450 4850 5450 4700
+Wire Wire Line
+	5550 4700 5800 4700
+Wire Wire Line
+	5350 5000 5350 4700
+$Comp
+L CONN_01X03 P16
+U 1 1 589B89AA
+P 6550 4500
+F 0 "P16" H 6550 4700 50  0000 C CNN
+F 1 "CONN_01X03" V 6650 4500 50  0000 C CNN
+F 2 "Connectors_Molex:Molex_KK-6410-03_03x2.54mm_Straight" H 6550 4500 50  0001 C CNN
+F 3 "" H 6550 4500 50  0000 C CNN
+	1    6550 4500
+	0    -1   -1   0   
+$EndComp
+$Comp
+L GND #PWR035
+U 1 1 589B89B1
+P 6900 5000
+F 0 "#PWR035" H 6900 4750 50  0001 C CNN
+F 1 "GND" H 6900 4850 50  0000 C CNN
+F 2 "" H 6900 5000 50  0000 C CNN
+F 3 "" H 6900 5000 50  0000 C CNN
+	1    6900 5000
+	0    -1   -1   0   
+$EndComp
+$Comp
+L +5V #PWR036
+U 1 1 589B89B7
+P 6900 4850
+F 0 "#PWR036" H 6900 4700 50  0001 C CNN
+F 1 "+5V" H 6900 4990 50  0000 C CNN
+F 2 "" H 6900 4850 50  0000 C CNN
+F 3 "" H 6900 4850 50  0000 C CNN
+	1    6900 4850
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	6450 5000 6900 5000
+Wire Wire Line
+	6550 4850 6900 4850
+Wire Wire Line
+	6550 4850 6550 4700
+Wire Wire Line
+	6650 4700 6900 4700
+Wire Wire Line
+	6450 5000 6450 4700
+Wire Notes Line
+	5050 4200 5050 5150
+Wire Notes Line
+	5050 5150 7200 5150
+Wire Notes Line
+	7200 5150 7200 4200
+Wire Notes Line
+	7200 4200 5050 4200
+NoConn ~ 8500 4150
+Wire Wire Line
+	8250 3550 8500 3550
+$EndSCHEMATC
